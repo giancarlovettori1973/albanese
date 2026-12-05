@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الضمائر: lo, la, gli, ne, ci — الدرس 8</title>
+<meta name="description" content="درس الإيطالية للمتعلمين العرب: القواعد من A1 إلى B1 مع تمارين محلولة.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <strong>الإيطالية للمتعلمين العرب · A1 → B1</strong>
+  <span>الضمائر: lo, la, gli, ne, ci — الدرس 8</span>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="tag gold">المستوى A2 — التوسّع · الدرس 8</div>
+    <h1>الضمائر: lo, la, gli, ne, ci</h1>
+    <p class="lesson-sub" style="margin-right:0;direction:ltr;text-align:left">مباشرة وغير مباشرة ومدموجة</p>
+    <p style="margin-top:16px">الضمائر تختصر الكلام وتجعله إيطاليًا حقيقيًا. الضمير المباشر يحلّ محل المفعول، وغير المباشر محل «لـ + شخص».</p>
+  </div>
+  <img class="avatar" src="../assets/maestra.jpg" alt="المعلمة أمام السبورة تشرح قواعد الإيطالية">
+</div>
+
+<section class="stage">
+  <div class="lavagna">
+    <div class="board-head">
+      <span class="chalk-title">الضمائر: lo, la, gli, ne, ci</span>
+      <span class="chalk-sub">مباشرة وغير مباشرة ومدموجة</span>
+    </div>
+    <div class="board-lines" id="boardLines"></div>
+    <div class="board-hint" id="boardHint">اضغط «تشغيل الدرس» لتكتب المعلمة على اللوحة وتشرح بصوتها</div>
+  </div>
+  <aside class="maestra">
+  <div class="teacher-card">
+    <div class="teacher-photo">
+      <img class="chiusa" src="../assets/velo-1-3.jpg" alt="المعلمة بالحجاب تشرح أمام اللوحة">
+      <div class="bocca" style="background-image:url(../assets/velo-2-3.jpg)"></div>
+      <div class="speaking" id="speaking"><span class="dot"></span> تتحدّث الآن</div>
+    </div>
+  </div>
+</aside>
+</section>
+
+<div class="controls">
+  <button id="playBtn" class="btn" type="button">▶ تشغيل الدرس</button>
+  <audio id="audio" controls preload="metadata" src="../audio/lezione-08.mp3"></audio>
+</div>
+
+<section class="block"><h3>الضمائر</h3><ul><li>مباشر: lo · la · li · le</li><li>غير مباشر: mi · ti · gli · le · ci · vi</li><li>مدموج: me lo · te lo · glielo · ce lo · ve lo</li></ul></section><section class="block"><h3>ne و ci</h3><ul><li>ne = منه/منها: Quanti fratelli hai? — Ne ho due.</li><li>ci = هناك/إليه: Vai a Roma? — Sì, ci vado.</li></ul></section>
+
+<section class="block">
+  <h3>أمثلة</h3>
+  <div class="ex"><div class="it">Lo conosco bene.</div><div class="ar">أعرفه جيدًا.</div></div><div class="ex"><div class="it">Glielo dico domani.</div><div class="ar">أقوله له غدًا.</div></div><div class="ex"><div class="it">Ne ho due. · Ci vado.</div><div class="ar">عندي اثنان منهم. · أذهب إلى هناك.</div></div>
+</section>
+
+<section class="block">
+  <h3>تمارين — أكمل ثم تحقّق</h3>
+  <ol class="drills"><li>استبدل: vedo Maria →<details><summary>الحل</summary><div class="ans">la vedo.</div></details></li><li>استبدل: parlo a Luca →<details><summary>الحل</summary><div class="ans">gli parlo.</div></details></li><li>اجمع الضميرين: dico a lui il libro →<details><summary>الحل</summary><div class="ans">glielo dico.</div></details></li><li>أجب بـ ne: Quanti libri hai?<details><summary>الحل</summary><div class="ans">Ne ho tre.</div></details></li><li>أجب بـ ci: Vai in Italia?<details><summary>الحل</summary><div class="ans">Sì, ci vado.</div></details></li></ol>
+</section>
+
+<nav class="nav">
+  <a href="07-imperfetto.html">→ Imperfetto والفرق الحاسم</a>
+  <a href="../index.html">الفهرس</a>
+  <a href="../grammatica/index.html">القواعد</a>
+  <a href="09-congiuntivo.html">صيغة الشرط (Congiuntivo) ←</a>
+</nav>
+
+<script>
+(function(){
+  var CUES = [[0.0, "الضمائر", "t"], [5.1, "مباشر: lo · la · li · le", "r"], [6.9, "lo conosco · la chiamo", "x"], [10.3, "غير مباشر: mi · ti · gli · le", "r"], [12.7, "gli parlo · le parlo", "x"], [16.0, "المدموجة", "r"], [18.7, "me lo · te lo · glielo", "x"], [21.4, "مثال", "r"], [23.1, "glielo dico", "x"], [24.7, "ne = منه · ci = هناك", "r"], [31.6, "ne ho due · ci vado", "x"]];
+  var box = document.getElementById('boardLines');
+  var hint = document.getElementById('boardHint');
+  var audio = document.getElementById('audio');
+  var btn = document.getElementById('playBtn');
+  var sp = document.getElementById('speaking');
+  var stage = document.querySelector('.maestra');
+  var els = [];
+  CUES.forEach(function(c){
+    var e = document.createElement('div');
+    e.className = 'line k-' + c[2];
+    e.textContent = c[1];
+    e.title = 'انتقل إلى هذه اللحظة';
+    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, c[0] + 0.05); });
+    box.appendChild(e); els.push(e);
+  });
+  function sync(){
+    var t = audio.currentTime, idx = -1;
+    for (var i = 0; i < CUES.length; i++) { if (CUES[i][0] <= t + 0.15) { idx = i; } }
+    for (var j = 0; j < els.length; j++) {
+      els[j].classList.toggle('on', j <= idx);
+      els[j].classList.toggle('active', j === idx);
+    }
+  }
+  btn.addEventListener('click', function(){
+    if (audio.paused) { audio.play(); } else { audio.pause(); }
+  });
+  audio.addEventListener('play', function(){
+    btn.textContent = '⏸ إيقاف';
+    hint.style.display = 'none';
+    sp.classList.add('on'); stage.classList.add('live');
+  });
+  audio.addEventListener('pause', function(){
+    btn.textContent = '▶ تشغيل الدرس';
+    sp.classList.remove('on'); stage.classList.remove('live');
+  });
+  audio.addEventListener('timeupdate', sync);
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('loadedmetadata', sync);
+  audio.addEventListener('ended', function(){
+    hint.style.display = 'block';
+    hint.textContent = 'انتهى شرح المعلمة — حلّ التمارين الآن';
+  });
+  sync();
+})();
+</script>
+
+<footer>درس الإيطالية L2 للمتعلمين العرب — قواعد · أمثلة · تمارين. المحتوى تعليمي، والصور والأصوات مولّدة للدرس.</footer>
+</div>
+<script id="teacher-sync">
+(function(){
+  var audio = document.querySelector('audio');
+  var box = document.querySelector('.teacher-photo');
+  if (!audio || !box) { return; }
+  var closed = box.querySelector('img.chiusa');
+  var bocca = box.querySelector('.bocca');
+  if (!closed || !bocca) { return; }
+
+  var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
+  var N = 5, shown = 3, current = 3, level = 0, lastLine = 0, last = 0;
+  var lines = [].slice.call(document.querySelectorAll('#boardLines .line'));
+  var board = document.querySelector('.lavagna');
+  var badge = document.getElementById('speaking');
+
+  for (var k = 1; k <= 2; k++) {
+    for (var j = 1; j <= N; j++) { new Image().src = base + '-' + k + '-' + j + '.jpg'; }
+  }
+
+  var ENV = null, RATE = 25;
+  try {
+    var raw = atob('AABwvL3L5NTn7v//2bSYe2SJuLi2wcCme3SGbltLO0GSg2xcfMy9vLakimpPP2ZkYWOZw9Pa/vrn1siylJ+pkIaFfHFsZ1ZBa2dNOS9udaGerqPHz7ygeXWRe2hUT5CKfXBlU0lISUhDNiccFA4KBwUDAgIBAQAAAAAAAAAAAAAAAUez2v//+/Ts2sKyqJaKfXRsYFlua2dmYVtRPSwgFxAMCAYEAwIBAQAAAAAAAC1ziv/tsZHM5tTO182ohGxRRGdiUkEvIhgREkeIhGtTSObm172ikIFxW0MwIhkSDDxdu6+Opp+UempgTToqHhYPCwgFBAMCAQEAAAAAAAAAAAAAAAGI1+v/7NjAop2brNjpzL69ztr////65tHFzc7JppF+ZF9nYF5eXVlSPy4hGBEMCAYEAwIBAQAAAAAAAAZVYGm0km/////66ciok4mBcV5HNCUbEzNckIxvZuDf1sikiHZuaF1MOSkdFQ84bpWKdmJQfIidkXVmXlE8Kx8WEAsIBgQDAgEBAAAAAAAAAAAAAABz0ur69PDo38/Jx7636OL279rQzMbDvbafkHFSf+X/////8dbKyc/DrJ2Zk4mAd2lROioeFQ8LCAUEAwIBAQAAAAAAQn6Ju8S+wurm1LGIYkYzJBoTDRK4wbTHvqWBXkQxIxk/aWuFsqaSfGRNOCgdFQ8KBwUEAgIBAQAAAAAAAAAAAAAAI//////tv45qUXt6dX2tqp6Qg313b2ZZQi8iGBEMCQYEAwIBAQAAAAAAACpNTVtkufbe//jMv//yz5x5bmJSPSwfFhALCAYEAwIBAQAAAAAAAACA0fHr5NnZ////////++zXu5+IoNn//9+uh3qDcF9cZ2t5eKHBzMrTy72smIJkSDQlGxMOCgcFA8b/+uni29jv//////Ho493Y1czFvLfD7P/////iv7XOyLGDX0QxIxkSDS55sMvJxdHQx66KcV1OTLPAz9LCs621qpyTjYqSmaSpqKuki67////61bOYcVNARkhGPy4hGBEMCQYEAwIBAQAAAAAAAAAAAAAAAUFWdpWe0N7XtJbw//HizK2Pb1E6Kj5Ft6iS2M66nINyYEk1JhsTDgoHBQMCAgEBAAAAAAAAAAA=');
+    ENV = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) { ENV[i] = raw.charCodeAt(i); }
+  } catch (e) { ENV = null; }
+
+  function loadHand(){
+    if (shown === current) { return; }
+    shown = current;
+    closed.src = base + '-1-' + current + '.jpg';
+    bocca.style.backgroundImage = 'url("' + base + '-2-' + current + '.jpg")';
+  }
+
+  function frameIndex(){
+    if (!board) { return 3; }
+    var el = null;
+    for (var i = lines.length - 1; i >= 0; i--) {
+      if (lines[i].classList.contains('active')) { el = lines[i]; break; }
+    }
+    if (!el) { return 3; }
+    var b = board.getBoundingClientRect();
+    var r = el.getBoundingClientRect();
+    var p = ((r.top + r.height / 2) - b.top) / b.height;
+    p = Math.min(1, Math.max(0, p));
+    return Math.min(N, Math.max(1, Math.round(p * (N - 1)) + 1));
+  }
+
+  function tick(ts){
+    var dt = last ? Math.min(100, ts - last) : 16;
+    last = ts;
+    var playing = !audio.paused && !audio.ended && audio.currentTime > 0.02;
+    if (badge) { badge.classList.toggle('on', playing); }
+
+    var target = 0;
+    if (playing && ENV) {
+      var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
+      target = Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
+    }
+    var k = target > level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
+    level += (target - level) * k;
+    bocca.style.opacity = level.toFixed(3);
+
+    if (playing && ts - lastLine > 450) { lastLine = ts; current = frameIndex(); }
+    loadHand();
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

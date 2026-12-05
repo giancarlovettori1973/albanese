@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>essere و avere — الدرس 4</title>
+<meta name="description" content="درس الإيطالية للمتعلمين العرب: القواعد من A1 إلى B1 مع تمارين محلولة.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <strong>الإيطالية للمتعلمين العرب · A1 → B1</strong>
+  <span>essere و avere — الدرس 4</span>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="tag gold">المستوى A1 — الأساس · الدرس 4</div>
+    <h1>essere و avere</h1>
+    <p class="lesson-sub" style="margin-right:0;direction:ltr;text-align:left">الفعلان اللذان يقوم عليهما كل شيء</p>
+    <p style="margin-top:16px">essere للكينونة والوصف، avere للملكية والحالة. والضمير يُحذف عادةً لأن نهاية الفعل تدل عليه.</p>
+  </div>
+  <img class="avatar" src="../assets/maestra.jpg" alt="المعلمة أمام السبورة تشرح قواعد الإيطالية">
+</div>
+
+<section class="stage">
+  <div class="lavagna">
+    <div class="board-head">
+      <span class="chalk-title">essere و avere</span>
+      <span class="chalk-sub">الفعلان اللذان يقوم عليهما كل شيء</span>
+    </div>
+    <div class="board-lines" id="boardLines"></div>
+    <div class="board-hint" id="boardHint">اضغط «تشغيل الدرس» لتكتب المعلمة على اللوحة وتشرح بصوتها</div>
+  </div>
+  <aside class="maestra">
+  <div class="teacher-card">
+    <div class="teacher-photo">
+      <img class="chiusa" src="../assets/velo-1-3.jpg" alt="المعلمة بالحجاب تشرح أمام اللوحة">
+      <div class="bocca" style="background-image:url(../assets/velo-2-3.jpg)"></div>
+      <div class="speaking" id="speaking"><span class="dot"></span> تتحدّث الآن</div>
+    </div>
+  </div>
+</aside>
+</section>
+
+<div class="controls">
+  <button id="playBtn" class="btn" type="button">▶ تشغيل الدرس</button>
+  <audio id="audio" controls preload="metadata" src="../audio/lezione-04.mp3"></audio>
+</div>
+
+<section class="block"><h3>التصريف</h3><ul><li>essere: sono · sei · è · siamo · siete · sono</li><li>avere: ho · hai · ha · abbiamo · avete · hanno</li></ul></section><section class="block"><h3>قواعد لا تُنسى</h3><ul><li>العمر بـ avere: ho 20 anni (لا sono 20 anni)</li><li>الجوع والعطش والخوف: ho fame · ho sete · ho paura</li><li>النفي: non قبل الفعل · السؤال بنفس الترتيب مع تغيير النبرة</li></ul></section>
+
+<section class="block">
+  <h3>أمثلة</h3>
+  <div class="ex"><div class="it">Sono studente. Sono egiziano.</div><div class="ar">أنا طالب. أنا مصري.</div></div><div class="ex"><div class="it">Ho 20 anni. Ho fame.</div><div class="ar">عمري 20 سنة. أنا جائع.</div></div><div class="ex"><div class="it">Non ho tempo. Sei italiano?</div><div class="ar">ليس عندي وقت. هل أنت إيطالي؟</div></div>
+</section>
+
+<section class="block">
+  <h3>تمارين — أكمل ثم تحقّق</h3>
+  <ol class="drills"><li>أكمل: Io ___ italiano.<details><summary>الحل</summary><div class="ans">sono.</div></details></li><li>أكمل: Tu ___ 25 anni.<details><summary>الحل</summary><div class="ans">hai — العمر بـ avere.</div></details></li><li>انفِ: sono stanco<details><summary>الحل</summary><div class="ans">non sono stanco.</div></details></li><li>ترجم: عندي سيارة<details><summary>الحل</summary><div class="ans">Ho una macchina.</div></details></li><li>صحّح: sono fame<details><summary>الحل</summary><div class="ans">ho fame.</div></details></li></ol>
+</section>
+
+<nav class="nav">
+  <a href="03-nomi-aggettivi.html">→ الأسماء والصفات</a>
+  <a href="../index.html">الفهرس</a>
+  <a href="../grammatica/index.html">القواعد</a>
+  <a href="05-presente.html">المضارع المنتظم ←</a>
+</nav>
+
+<script>
+(function(){
+  var CUES = [[0.0, "essere · avere", "t"], [6.4, "essere: الوصف والكينونة", "r"], [8.3, "sono studente", "x"], [11.7, "avere: الملكية والحالة", "r"], [13.5, "ho una macchina", "x"], [20.0, "العمر بـ avere", "r"], [26.6, "sono 20 anni ✗", "x"], [28.7, "الصواب", "r"], [30.3, "ho 20 anni ✓", "x"], [32.1, "النفي: non + الفعل", "r"], [36.2, "non ho tempo", "x"]];
+  var box = document.getElementById('boardLines');
+  var hint = document.getElementById('boardHint');
+  var audio = document.getElementById('audio');
+  var btn = document.getElementById('playBtn');
+  var sp = document.getElementById('speaking');
+  var stage = document.querySelector('.maestra');
+  var els = [];
+  CUES.forEach(function(c){
+    var e = document.createElement('div');
+    e.className = 'line k-' + c[2];
+    e.textContent = c[1];
+    e.title = 'انتقل إلى هذه اللحظة';
+    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, c[0] + 0.05); });
+    box.appendChild(e); els.push(e);
+  });
+  function sync(){
+    var t = audio.currentTime, idx = -1;
+    for (var i = 0; i < CUES.length; i++) { if (CUES[i][0] <= t + 0.15) { idx = i; } }
+    for (var j = 0; j < els.length; j++) {
+      els[j].classList.toggle('on', j <= idx);
+      els[j].classList.toggle('active', j === idx);
+    }
+  }
+  btn.addEventListener('click', function(){
+    if (audio.paused) { audio.play(); } else { audio.pause(); }
+  });
+  audio.addEventListener('play', function(){
+    btn.textContent = '⏸ إيقاف';
+    hint.style.display = 'none';
+    sp.classList.add('on'); stage.classList.add('live');
+  });
+  audio.addEventListener('pause', function(){
+    btn.textContent = '▶ تشغيل الدرس';
+    sp.classList.remove('on'); stage.classList.remove('live');
+  });
+  audio.addEventListener('timeupdate', sync);
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('loadedmetadata', sync);
+  audio.addEventListener('ended', function(){
+    hint.style.display = 'block';
+    hint.textContent = 'انتهى شرح المعلمة — حلّ التمارين الآن';
+  });
+  sync();
+})();
+</script>
+
+<footer>درس الإيطالية L2 للمتعلمين العرب — قواعد · أمثلة · تمارين. المحتوى تعليمي، والصور والأصوات مولّدة للدرس.</footer>
+</div>
+<script id="teacher-sync">
+(function(){
+  var audio = document.querySelector('audio');
+  var box = document.querySelector('.teacher-photo');
+  if (!audio || !box) { return; }
+  var closed = box.querySelector('img.chiusa');
+  var bocca = box.querySelector('.bocca');
+  if (!closed || !bocca) { return; }
+
+  var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
+  var N = 5, shown = 3, current = 3, level = 0, lastLine = 0, last = 0;
+  var lines = [].slice.call(document.querySelectorAll('#boardLines .line'));
+  var board = document.querySelector('.lavagna');
+  var badge = document.getElementById('speaking');
+
+  for (var k = 1; k <= 2; k++) {
+    for (var j = 1; j <= N; j++) { new Image().src = base + '-' + k + '-' + j + '.jpg'; }
+  }
+
+  var ENV = null, RATE = 25;
+  try {
+    var raw = atob('AAADRX97iq2tn4+spZnF////7c+dd1tjrKSfnq7N7/////////PKlWxYY6Gfo66n0tjFpIF+xbeGYoW2vMbV0cOjjoR7cFRBNlBoZWFWQC4hGBEMPsnRtpR7Zpafk4iAeXeku9PMuYxnYamhko2u9P//////+cWRd3a71dXMvMHCt7Cpo6ConoBnUkAxJkhcWlVGMyQaEw0JBwUDAgEBAAAAAAAAARMkKW64s7vQtI9pZ9O9uv//6M+thWRbWEw5KR0VDwsIBQQCAgEBAAAAAAAAAZbh9vXo1MK1o5iajn6AyNTX1cG7x8bf19LNwrCaeFtHbMzQ0s7CkHBcncfi3M7FyruumoBrXFGKgXdybm1pUT47XWNdTzoqHhUPCwgFBAMCAQEAAAAAAAGX///69Ozl4dHC29e5i2hVUmRjX1lOOysfFhALCAYEAwIBAQAAAAAAAABw5v//+Onf29X/////7dPKvbzOzNTS0NvAnIVxY1+WjWtTQHHAvK+ZhYrHzJ50VD1ToKzG4uHOm29QOikeFQ8LCIPP6+K3nu//////8eDaz8Cqi32SsrXJ1Mu1hnqXjYBnTz4zpMHAurK2zLyMaKe4nIKV7Obe0s7RwrKmr62zrqOUhXNeUVJbWFNEMSMZEg0JBgUDAgEBAAAAAAAAAAAAAAAItez/9OexhLWojHp3s6jL6+jYxNny//////rtz6Wj//////DXvaWdnJiLa044KB0VDwoIFq/Y1s7Evdvx///56OXt486uj3CqurGlmYptUk1zZFeCnaikoLGsh2JHMyQaFKr/9d/BpY93ZFNGYW9pZF5YTz4tIRcRDAgGBAMCBBgwLoKkj2pRpqSRbmdrcXJxbGRaRDEjGRINCQYEAwIBAQAAAAAAAAEPIy8un8G9z9bIp53+8OC7inDO+/HYu6KPgnZpV0EvIhgRDAkGBAMCAQEAAAAAAAAABB0mPdbTyr+6uLGotK6YgXlycGxoYllJNCYbEw4KBwUDAgEBAQAAAAAAI5vw6cKeifjx5s2YdZjx6c+zno6AdWlZRjIkGhMNCQcFAwIBAQAAAAAAAAAJyO3////////+3baJaFGa3Oru2LevpYdkUZ2wr+n////47dSeeWGKtb25r6a/7P/79Pj77sOQbWS5rKeuvLeysq2IZ09MhYB1bGdjYl5YTjopHhUPCwgFBAMCAQEAAAAAAAAAAAAAAFh2lc3m0qmKffj05NjV0sGVk/Hew7fOyr+woY+Ee2xWPi0gFxZcjtbZz87dvIyAp5+VgmhQTExFNSYcFA4KBwUDAgIBAQAAAAAAAAAAAA==');
+    ENV = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) { ENV[i] = raw.charCodeAt(i); }
+  } catch (e) { ENV = null; }
+
+  function loadHand(){
+    if (shown === current) { return; }
+    shown = current;
+    closed.src = base + '-1-' + current + '.jpg';
+    bocca.style.backgroundImage = 'url("' + base + '-2-' + current + '.jpg")';
+  }
+
+  function frameIndex(){
+    if (!board) { return 3; }
+    var el = null;
+    for (var i = lines.length - 1; i >= 0; i--) {
+      if (lines[i].classList.contains('active')) { el = lines[i]; break; }
+    }
+    if (!el) { return 3; }
+    var b = board.getBoundingClientRect();
+    var r = el.getBoundingClientRect();
+    var p = ((r.top + r.height / 2) - b.top) / b.height;
+    p = Math.min(1, Math.max(0, p));
+    return Math.min(N, Math.max(1, Math.round(p * (N - 1)) + 1));
+  }
+
+  function tick(ts){
+    var dt = last ? Math.min(100, ts - last) : 16;
+    last = ts;
+    var playing = !audio.paused && !audio.ended && audio.currentTime > 0.02;
+    if (badge) { badge.classList.toggle('on', playing); }
+
+    var target = 0;
+    if (playing && ENV) {
+      var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
+      target = Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
+    }
+    var k = target > level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
+    level += (target - level) * k;
+    bocca.style.opacity = level.toFixed(3);
+
+    if (playing && ts - lastLine > 450) { lastLine = ts; current = frameIndex(); }
+    loadHand();
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

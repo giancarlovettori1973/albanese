@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صيغة الشرط (Congiuntivo) — الدرس 9</title>
+<meta name="description" content="درس الإيطالية للمتعلمين العرب: القواعد من A1 إلى B1 مع تمارين محلولة.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <strong>الإيطالية للمتعلمين العرب · A1 → B1</strong>
+  <span>صيغة الشرط (Congiuntivo) — الدرس 9</span>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="tag gold">المستوى B1 — الاستقلال · الدرس 9</div>
+    <h1>صيغة الشرط (Congiuntivo)</h1>
+    <p class="lesson-sub" style="margin-right:0;direction:ltr;text-align:left">الرأي والرغبة والشك</p>
+    <p style="margin-top:16px">هذه القاعدة هي التي تجعل إيطاليتك تبدو طبيعية. المعلومة تأخذ indicativo، والرأي يأخذ congiuntivo.</p>
+  </div>
+  <img class="avatar" src="../assets/maestra.jpg" alt="المعلمة أمام السبورة تشرح قواعد الإيطالية">
+</div>
+
+<section class="stage">
+  <div class="lavagna">
+    <div class="board-head">
+      <span class="chalk-title">صيغة الشرط (Congiuntivo)</span>
+      <span class="chalk-sub">الرأي والرغبة والشك</span>
+    </div>
+    <div class="board-lines" id="boardLines"></div>
+    <div class="board-hint" id="boardHint">اضغط «تشغيل الدرس» لتكتب المعلمة على اللوحة وتشرح بصوتها</div>
+  </div>
+  <aside class="maestra">
+  <div class="teacher-card">
+    <div class="teacher-photo">
+      <img class="chiusa" src="../assets/velo-1-3.jpg" alt="المعلمة بالحجاب تشرح أمام اللوحة">
+      <div class="bocca" style="background-image:url(../assets/velo-2-3.jpg)"></div>
+      <div class="speaking" id="speaking"><span class="dot"></span> تتحدّث الآن</div>
+    </div>
+  </div>
+</aside>
+</section>
+
+<div class="controls">
+  <button id="playBtn" class="btn" type="button">▶ تشغيل الدرس</button>
+  <audio id="audio" controls preload="metadata" src="../audio/lezione-09.mp3"></audio>
+</div>
+
+<section class="block"><h3>النهايات</h3><ul><li>parli · parli · parli · parliamo · parliate · parlino</li><li>شواذ: sia · abbia · vada · faccia · venga · possa · voglia</li></ul></section><section class="block"><h3>بعد ماذا؟</h3><ul><li>الرأي والاعتقاد: penso che · credo che · mi sembra che</li><li>الرغبة والخوف: spero che · ho paura che</li><li>روابط: benché · sebbene · prima che · perché</li></ul></section>
+
+<section class="block">
+  <h3>أمثلة</h3>
+  <div class="ex"><div class="it">Penso che tu abbia ragione.</div><div class="ar">أعتقد أنك على حق.</div></div><div class="ex"><div class="it">Spero che venga domani.</div><div class="ar">آمل أن يأتي غدًا.</div></div><div class="ex"><div class="it">So che è vero / Penso che sia vero.</div><div class="ar">أعرف أنها حقيقة / أعتقد أنها حقيقة.</div></div>
+</section>
+
+<section class="block">
+  <h3>تمارين — أكمل ثم تحقّق</h3>
+  <ol class="drills"><li>أكمل: Penso che lui ___ (essere) stanco.<details><summary>الحل</summary><div class="ans">sia.</div></details></li><li>أكمل: Spero che tu ___ (venire).<details><summary>الحل</summary><div class="ans">venga.</div></details></li><li>أكمل: Benché ___ (fare) freddo, esco.<details><summary>الحل</summary><div class="ans">faccia.</div></details></li><li>صحّح: penso che è giusto<details><summary>الحل</summary><div class="ans">penso che sia giusto.</div></details></li><li>اختر: So che ___ (è / sia) tardi.<details><summary>الحل</summary><div class="ans">è — معلومة.</div></details></li></ol>
+</section>
+
+<nav class="nav">
+  <a href="08-pronomi.html">→ الضمائر: lo, la, gli, ne, ci</a>
+  <a href="../index.html">الفهرس</a>
+  <a href="../grammatica/index.html">القواعد</a>
+  <a href="10-periodo-ipotetico.html">الجمل الشرطية الثلاثة ←</a>
+</nav>
+
+<script>
+(function(){
+  var CUES = [[0.0, "Congiuntivo: صيغة الشرط", "t"], [4.7, "النهايات", "r"], [6.6, "parli · parliamo · parlino", "x"], [12.5, "شواذ", "r"], [14.7, "sia · abbia · vada · faccia · possa", "x"], [21.2, "بعد: penso che · spero che · benché", "r"], [25.2, "penso che tu abbia ragione", "x"], [27.6, "معلومة = indicativo", "r"], [34.1, "so che è vero", "x"], [35.8, "رأي = congiuntivo", "r"], [37.3, "penso che sia vero", "x"]];
+  var box = document.getElementById('boardLines');
+  var hint = document.getElementById('boardHint');
+  var audio = document.getElementById('audio');
+  var btn = document.getElementById('playBtn');
+  var sp = document.getElementById('speaking');
+  var stage = document.querySelector('.maestra');
+  var els = [];
+  CUES.forEach(function(c){
+    var e = document.createElement('div');
+    e.className = 'line k-' + c[2];
+    e.textContent = c[1];
+    e.title = 'انتقل إلى هذه اللحظة';
+    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, c[0] + 0.05); });
+    box.appendChild(e); els.push(e);
+  });
+  function sync(){
+    var t = audio.currentTime, idx = -1;
+    for (var i = 0; i < CUES.length; i++) { if (CUES[i][0] <= t + 0.15) { idx = i; } }
+    for (var j = 0; j < els.length; j++) {
+      els[j].classList.toggle('on', j <= idx);
+      els[j].classList.toggle('active', j === idx);
+    }
+  }
+  btn.addEventListener('click', function(){
+    if (audio.paused) { audio.play(); } else { audio.pause(); }
+  });
+  audio.addEventListener('play', function(){
+    btn.textContent = '⏸ إيقاف';
+    hint.style.display = 'none';
+    sp.classList.add('on'); stage.classList.add('live');
+  });
+  audio.addEventListener('pause', function(){
+    btn.textContent = '▶ تشغيل الدرس';
+    sp.classList.remove('on'); stage.classList.remove('live');
+  });
+  audio.addEventListener('timeupdate', sync);
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('loadedmetadata', sync);
+  audio.addEventListener('ended', function(){
+    hint.style.display = 'block';
+    hint.textContent = 'انتهى شرح المعلمة — حلّ التمارين الآن';
+  });
+  sync();
+})();
+</script>
+
+<footer>درس الإيطالية L2 للمتعلمين العرب — قواعد · أمثلة · تمارين. المحتوى تعليمي، والصور والأصوات مولّدة للدرس.</footer>
+</div>
+<script id="teacher-sync">
+(function(){
+  var audio = document.querySelector('audio');
+  var box = document.querySelector('.teacher-photo');
+  if (!audio || !box) { return; }
+  var closed = box.querySelector('img.chiusa');
+  var bocca = box.querySelector('.bocca');
+  if (!closed || !bocca) { return; }
+
+  var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
+  var N = 5, shown = 3, current = 3, level = 0, lastLine = 0, last = 0;
+  var lines = [].slice.call(document.querySelectorAll('#boardLines .line'));
+  var board = document.querySelector('.lavagna');
+  var badge = document.getElementById('speaking');
+
+  for (var k = 1; k <= 2; k++) {
+    for (var j = 1; j <= N; j++) { new Image().src = base + '-' + k + '-' + j + '.jpg'; }
+  }
+
+  var ENV = null, RATE = 25;
+  try {
+    var raw = atob('AAACSoR9hK6voofE2szK3NTAkYWBc27H////////9MCLamCdm5CCgNDPx+3hp3t52v///++3iWhnd3Fzi6Tc1quIZkqAsNTRzcG2r6GVp8XBvLi0pp+ThnVgT0I6REhEQjssIBcQCwgGBAMCAQEAAAAAAAAAAAAAAAP8/////+vBppuasK2mloh0V0J/g3ViWllXU0w7Kx8WEAsIBgQDAgEBAAAAAAAAAgPp/////tq6ppaGgHBaQi8iGBEMCV32///26cWplYZ2bWBOOSkdFQ8Lddv38ejat5uIfnRtYEs2JxwUDgpfysOlkod/kNfWy7ytnY+Fe29aQi8iGBIOm9HCqpeKgZ3n49zUu4tlVYl/ZEg0JRsUqc7IsJF9bWRhYGBcUTwsHxYQCwgGBAMCAQEAAAAAAAAAAAAAAAOj6P/45ruXb1nNqH1d7f//8s+cgYmHrZhxVGhzb3d5dGxgSTUmGxMOCgcFAwIBAQEAAAAAAAMbPD1FpePw7N/JtZuAYUczJBoTa+vt5MehhG5tg352aFI8Kx8iPkzU9vXx5Mukl4d0XEMwIxkTEQ975Ozfvo5pWE5NXFNCMSMZEhFBPsj2797LuquNh35vWUEvIhgRDAk6/P/ouJV8aFeZl4VoTDYnHC4+Ss3Sv6OKdmliXFNDMSMZEg0JBgQDAgEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACZKmdeVlBNzap0M3IxsSyqp6RhHh2cmRbZlA+PWh+psXIwc/Nv5uGjopzVGbI1dTY4N7Zxra+u7Sej5ybkHpya2BrbldCNztbWVVLOCgdFQ8KBwUEAgIBAQAAAAAAAAAAAAAAAlb9+PHRrozA9tWjoP/Sn5z//+7Ds///5uLUqYyqwLekl4x7YUczJRoTDQkHBQMCAQEAAAAAAAAAAAAACsL4//Ts47OJaVqyqJB/XkQ0Nnt7clpBLyIYEQwJBgqd9f/////s2cjAv764oZjz//bepHud0c21i3j////12NawgmWgs45rWMPm6cicgX+7s5tzUzwrHxYQCwhqyN3W0LyrlY2Th2ZKjMjZ7vz55rWEYEuy4+L57L2n4/7//9+nkIqDeGlbXnVvZFM8Kx8WEAsIBgQDAgEBAAAAAAAAAAAAAAAHKShb3M6cesj//+28ovH/686pkHZbQi8iGBEMCQYEAwIBAQAAAAAAABjP//Xk1KZ5WaWuz////ePFrpiAXUMwIxkSDQkGBAMCAQEAAAAAAQe4//fluZqQ/+Kqne3EoY3//+DA///vy6yRd1pBLyIYEQwJBgQDAgEBAAAA');
+    ENV = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) { ENV[i] = raw.charCodeAt(i); }
+  } catch (e) { ENV = null; }
+
+  function loadHand(){
+    if (shown === current) { return; }
+    shown = current;
+    closed.src = base + '-1-' + current + '.jpg';
+    bocca.style.backgroundImage = 'url("' + base + '-2-' + current + '.jpg")';
+  }
+
+  function frameIndex(){
+    if (!board) { return 3; }
+    var el = null;
+    for (var i = lines.length - 1; i >= 0; i--) {
+      if (lines[i].classList.contains('active')) { el = lines[i]; break; }
+    }
+    if (!el) { return 3; }
+    var b = board.getBoundingClientRect();
+    var r = el.getBoundingClientRect();
+    var p = ((r.top + r.height / 2) - b.top) / b.height;
+    p = Math.min(1, Math.max(0, p));
+    return Math.min(N, Math.max(1, Math.round(p * (N - 1)) + 1));
+  }
+
+  function tick(ts){
+    var dt = last ? Math.min(100, ts - last) : 16;
+    last = ts;
+    var playing = !audio.paused && !audio.ended && audio.currentTime > 0.02;
+    if (badge) { badge.classList.toggle('on', playing); }
+
+    var target = 0;
+    if (playing && ENV) {
+      var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
+      target = Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
+    }
+    var k = target > level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
+    level += (target - level) * k;
+    bocca.style.opacity = level.toFixed(3);
+
+    if (playing && ts - lastLine > 450) { lastLine = ts; current = frameIndex(); }
+    loadHand();
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

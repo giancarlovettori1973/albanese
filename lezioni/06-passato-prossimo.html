@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الماضي القريب — الدرس 6</title>
+<meta name="description" content="درس الإيطالية للمتعلمين العرب: القواعد من A1 إلى B1 مع تمارين محلولة.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <strong>الإيطالية للمتعلمين العرب · A1 → B1</strong>
+  <span>الماضي القريب — الدرس 6</span>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="tag gold">المستوى A2 — التوسّع · الدرس 6</div>
+    <h1>الماضي القريب</h1>
+    <p class="lesson-sub" style="margin-right:0;direction:ltr;text-align:left">avere/essere + اسم المفعول</p>
+    <p style="margin-top:16px">الماضي الأكثر استعمالًا في الكلام اليومي. صيغته بسيطة، لكن اختيار avere أو essere يغيّر كل شيء.</p>
+  </div>
+  <img class="avatar" src="../assets/maestra.jpg" alt="المعلمة أمام السبورة تشرح قواعد الإيطالية">
+</div>
+
+<section class="stage">
+  <div class="lavagna">
+    <div class="board-head">
+      <span class="chalk-title">الماضي القريب</span>
+      <span class="chalk-sub">avere/essere + اسم المفعول</span>
+    </div>
+    <div class="board-lines" id="boardLines"></div>
+    <div class="board-hint" id="boardHint">اضغط «تشغيل الدرس» لتكتب المعلمة على اللوحة وتشرح بصوتها</div>
+  </div>
+  <aside class="maestra">
+  <div class="teacher-card">
+    <div class="teacher-photo">
+      <img class="chiusa" src="../assets/velo-1-3.jpg" alt="المعلمة بالحجاب تشرح أمام اللوحة">
+      <div class="bocca" style="background-image:url(../assets/velo-2-3.jpg)"></div>
+      <div class="speaking" id="speaking"><span class="dot"></span> تتحدّث الآن</div>
+    </div>
+  </div>
+</aside>
+</section>
+
+<div class="controls">
+  <button id="playBtn" class="btn" type="button">▶ تشغيل الدرس</button>
+  <audio id="audio" controls preload="metadata" src="../audio/lezione-06.mp3"></audio>
+</div>
+
+<section class="block"><h3>الصيغة</h3><ul><li>avere أو essere في المضارع + اسم المفعول: -ato · -uto · -ito</li><li>أفعال الحركة والحالة تأخذ essere: andare, venire, arrivare, partire, uscire, nascere</li><li>كل فعل انعكاسي يأخذ essere: mi sono svegliato</li></ul></section><section class="block"><h3>الاتفاق</h3><ul><li>مع essere، اسم المفعول يتغيّر مع الفاعل: sono andato · sono andata · siamo andati · sono partite</li><li>مع avere لا يتغيّر: ho mangiato · abbiamo visto</li></ul></section>
+
+<section class="block">
+  <h3>أمثلة</h3>
+  <div class="ex"><div class="it">Ieri ho mangiato la pizza.</div><div class="ar">أمس أكلت البيتزا.</div></div><div class="ex"><div class="it">Siamo andati al cinema.</div><div class="ar">ذهبنا إلى السينما.</div></div><div class="ex"><div class="it">Le ragazze sono partite.</div><div class="ar">الفتيات رحلن.</div></div>
+</section>
+
+<section class="block">
+  <h3>تمارين — أكمل ثم تحقّق</h3>
+  <ol class="drills"><li>أكمل: Ieri ___ (mangiare) la pasta.<details><summary>الحل</summary><div class="ans">ho mangiato.</div></details></li><li>أكمل: Maria ___ (partire) alle 8.<details><summary>الحل</summary><div class="ans">è partita.</div></details></li><li>أكمل: Noi ___ (andare) a Roma.<details><summary>الحل</summary><div class="ans">siamo andati.</div></details></li><li>صحّح: mi ho svegliato tardi<details><summary>الحل</summary><div class="ans">mi sono svegliato tardi.</div></details></li><li>حوّل إلى الماضي: Vedo un film.<details><summary>الحل</summary><div class="ans">Ho visto un film.</div></details></li></ol>
+</section>
+
+<nav class="nav">
+  <a href="05-presente.html">→ المضارع المنتظم</a>
+  <a href="../index.html">الفهرس</a>
+  <a href="../grammatica/index.html">القواعد</a>
+  <a href="07-imperfetto.html">Imperfetto والفرق الحاسم ←</a>
+</nav>
+
+<script>
+(function(){
+  var CUES = [[0.0, "الماضي القريب", "t"], [9.1, "avere/essere + اسم المفعول", "r"], [18.1, "-ato · -uto · -ito", "r"], [19.7, "ieri ho mangiato la pizza", "x"], [22.3, "مع essere: اسم المفعول يتغيّر", "r"], [27.7, "sono andata · sono partite", "x"], [32.3, "الانعكاسي دائمًا essere", "r"], [37.0, "mi sono svegliato ✓", "x"], [38.9, "خطأ", "r"], [40.1, "mi ho svegliato ✗", "x"]];
+  var box = document.getElementById('boardLines');
+  var hint = document.getElementById('boardHint');
+  var audio = document.getElementById('audio');
+  var btn = document.getElementById('playBtn');
+  var sp = document.getElementById('speaking');
+  var stage = document.querySelector('.maestra');
+  var els = [];
+  CUES.forEach(function(c){
+    var e = document.createElement('div');
+    e.className = 'line k-' + c[2];
+    e.textContent = c[1];
+    e.title = 'انتقل إلى هذه اللحظة';
+    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, c[0] + 0.05); });
+    box.appendChild(e); els.push(e);
+  });
+  function sync(){
+    var t = audio.currentTime, idx = -1;
+    for (var i = 0; i < CUES.length; i++) { if (CUES[i][0] <= t + 0.15) { idx = i; } }
+    for (var j = 0; j < els.length; j++) {
+      els[j].classList.toggle('on', j <= idx);
+      els[j].classList.toggle('active', j === idx);
+    }
+  }
+  btn.addEventListener('click', function(){
+    if (audio.paused) { audio.play(); } else { audio.pause(); }
+  });
+  audio.addEventListener('play', function(){
+    btn.textContent = '⏸ إيقاف';
+    hint.style.display = 'none';
+    sp.classList.add('on'); stage.classList.add('live');
+  });
+  audio.addEventListener('pause', function(){
+    btn.textContent = '▶ تشغيل الدرس';
+    sp.classList.remove('on'); stage.classList.remove('live');
+  });
+  audio.addEventListener('timeupdate', sync);
+  audio.addEventListener('seeked', sync);
+  audio.addEventListener('loadedmetadata', sync);
+  audio.addEventListener('ended', function(){
+    hint.style.display = 'block';
+    hint.textContent = 'انتهى شرح المعلمة — حلّ التمارين الآن';
+  });
+  sync();
+})();
+</script>
+
+<footer>درس الإيطالية L2 للمتعلمين العرب — قواعد · أمثلة · تمارين. المحتوى تعليمي، والصور والأصوات مولّدة للدرس.</footer>
+</div>
+<script id="teacher-sync">
+(function(){
+  var audio = document.querySelector('audio');
+  var box = document.querySelector('.teacher-photo');
+  if (!audio || !box) { return; }
+  var closed = box.querySelector('img.chiusa');
+  var bocca = box.querySelector('.bocca');
+  if (!closed || !bocca) { return; }
+
+  var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
+  var N = 5, shown = 3, current = 3, level = 0, lastLine = 0, last = 0;
+  var lines = [].slice.call(document.querySelectorAll('#boardLines .line'));
+  var board = document.querySelector('.lavagna');
+  var badge = document.getElementById('speaking');
+
+  for (var k = 1; k <= 2; k++) {
+    for (var j = 1; j <= N; j++) { new Image().src = base + '-' + k + '-' + j + '.jpg'; }
+  }
+
+  var ENV = null, RATE = 25;
+  try {
+    var raw = atob('AAAEPIGBjZeUkX6j0su2mpnQy8fBsp+PhIGNt9DSwqTP79q2jGeBdFZIPC6Ku7OqnIx4Y045MYR/eXSQ///59/HdwKmZj4mBd2pTPCsfFhALCAYEAwLY////9NzW1sq7psLMuaWYlK////3t///////hupuJd2V+0d3j6tu6jmZeyN3RvqGYnoBpVklYvtfh4d3Mso9nSjUmGxQOCgkKtrWy//PYvaGCalxRRnv/////////9M+cdWllX2lnZmVeW1hSSDYmHBQOCgcFAwICAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAACAkO6on1hW7LFuqOTiKS36f///8qSgKajoZqFZEk6mYxzXkxlesSohXBksd/cu45nUY+Zo5dxU0Vtg4mHdVU+LCAXEAsIBgQJebrY1tDIw8GuhmFIs/j15s+wjWhMPKOXfWlUWnbUwJp/aaC9vLKktcPEvY9pUXewrqCEYEUyJBkSDQkGBQMMeMfZ29fNxcO7poNhRzgwIxoTDgoIBwujpINtWUholtW8mIFvpsCwiGNdvL+9qn5cR2ZqZ2JWRDEjGRINCQYEAwIBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABG///86NTBrZmCfW1jdIuYpqmfi3prWEIvIhgRDAkGBAMCAQEAAAAAAAAWQld6////5/Tw+fPk18/Fua6Owf/0t7DPy96yiZeol3FhWU1TTkIxIxkSDQkGBAMCAQEAAAAAAAAAAAAAAABXy///7v//8dW8sbC9saimiHBeTpWanpmPgnFdRDEjGRINCQYEAwIQdb2gg2q8///428KvnY56XkxUXqjD4eff19LPzse3nXhbWlxRS53f3NXVzcO10MzGxN3Yz7+wqKeed1pFVnNtZV1ZYmNeXllTRjMkGhMNCQcFAwIBAQAAAAAAAAAAAAAAAxkrK4SuqKrc2MW4pMf///nlr4R2bF9POyoeFhAYKi2PkpOinpSJfXnk3tO6mHNkX1NFMyQaEw0JSoji1tDw0rb/9rqRfZuPeGiak5eJasbBonxdZXp2X0pWUkYzJRoTDQoHBQMCAQEBAAAAAAAAAAAAAAGJ4f/w26R7zdW5paWYb1A6SoN8dmxnYFM+LSAXEAwIBgQIMc3y////+NzDtZhxWISTi3BeU1DDwsDg7+rn3LmZqayolHOS////+fT//+rGupl+aFVtdG1lXldLOCgdFQ8KBwUEAgIBAQAAAAAAAAAAAAAAQWiGlYBtZdvPyu7juZeD//7s2tn//fLTnn9uXks2JxwUDgoHBQMCAgEBAAAAAAAAAqH///3x5d/Su5yAYkczJBoTDQkHBQMCAQEAAAAAL2JygJHW/+u+mH/P/+7Xwdz36dSpf2xgUDsrHxYQCwgGBAMCAQEAAAAA');
+    ENV = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) { ENV[i] = raw.charCodeAt(i); }
+  } catch (e) { ENV = null; }
+
+  function loadHand(){
+    if (shown === current) { return; }
+    shown = current;
+    closed.src = base + '-1-' + current + '.jpg';
+    bocca.style.backgroundImage = 'url("' + base + '-2-' + current + '.jpg")';
+  }
+
+  function frameIndex(){
+    if (!board) { return 3; }
+    var el = null;
+    for (var i = lines.length - 1; i >= 0; i--) {
+      if (lines[i].classList.contains('active')) { el = lines[i]; break; }
+    }
+    if (!el) { return 3; }
+    var b = board.getBoundingClientRect();
+    var r = el.getBoundingClientRect();
+    var p = ((r.top + r.height / 2) - b.top) / b.height;
+    p = Math.min(1, Math.max(0, p));
+    return Math.min(N, Math.max(1, Math.round(p * (N - 1)) + 1));
+  }
+
+  function tick(ts){
+    var dt = last ? Math.min(100, ts - last) : 16;
+    last = ts;
+    var playing = !audio.paused && !audio.ended && audio.currentTime > 0.02;
+    if (badge) { badge.classList.toggle('on', playing); }
+
+    var target = 0;
+    if (playing && ENV) {
+      var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
+      target = Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
+    }
+    var k = target > level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
+    level += (target - level) * k;
+    bocca.style.opacity = level.toFixed(3);
+
+    if (playing && ts - lastLine > 450) { lastLine = ts; current = frameIndex(); }
+    loadHand();
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
