@@ -1,40 +1,40 @@
-# الإيطالية للمتعلمين العرب — A1 → B1
+# Italishtja për shqiptarët — A1 → B1
 
-موقع تعليمي ثابت (HTML/CSS فقط) لتعليم قواعد الإيطالية للناطقين بالعربية، من المستوى A1 إلى B1.
+Faqe mësimore statike (vetëm HTML/CSS) për mësimin e gramatikës së italishtes për shqiptarët, nga niveli A1 në B1.
 
-## المحتوى
+## Përmbajtja
 
-- `index.html` — الفهرس: 12 درسًا موزّعة على ثلاث مستويات، مع مقدّمة صوتية.
-- `grammatica/` — 34 صفحة قواعد: 12 موضوعًا في A1، و9 في A2، و9 في B1، وثلاث صفحات معجم (لها كذلك صوت المعلمة ولوحة المحاور: `grammatica/audio/lessico-a1.mp3`، `lessico-a2.mp3`، `lessico-b1.mp3`). كل موضوع: شرح صوتي بالعربية مع أمثلة إيطالية منطوقة (المعلمة بالحجاب تتكلّم وتكتب على اللوحة)، القاعدة بالعربية، جداول تصريف، خمسة أمثلة مترجمة، وستة تمارين محلولة. وفي صفحات المعجم تُقرأ الكلمات بالإيطالية ثم تُشرح بالعربية محورًا محورًا، مع كتابة عنوان كل محور على اللوحة. الصوت في `grammatica/audio/`. فهرسها في `grammatica/index.html`.
-- `lezioni/` — صفحة لكل درس: شرح المعلمة (صوت mp3)، القاعدة بالعربية، أمثلة إيطالية مترجمة، 5 تمارين مع حلول قابلة للفتح.
-- `assets/` — التنسيق (`style.css`) وصور المعلمة (امرأة بالحجاب). في صفحة الدرس صورتها الحقيقية تتحرّك: يفتح فمها عندما يتكلّم الصوت، ويدها تنتقل بين مواضع اللوحة مع السطر المكتوب (`velo-1-*.jpg` فم مغلق، `velo-2-*.jpg` فم مفتوح، خمسة مواضع لليد في كل مجموعة).
-- `audio/` — تسجيلات الشرح (عربي + أمثلة إيطالية).
+- `index.html` — indeksi: 12 mësime të ndara në tri nivele, me hyrje zanore.
+- `lezioni/` — një faqe për çdo mësim: shpjegimi i mësueses (mp3), rregullat shqip, shembuj italisht të përkthyer, 5 ushtrime me zgjidhje që hapen.
+- `grammatica/` — 34 faqe gramatike: 12 tema në A1, 9 në A2, 9 në B1 dhe tri faqe fjalori (me zërin e mësueses dhe dërrasën e shkruar: `grammatica/audio/lessico-a1.mp3`, `lessico-a2.mp3`, `lessico-b1.mp3`). Çdo temë: shpjegim me zë shqip dhe shembuj italisht, rregullat shqip, tabela zgjedhimi, pesë shembuj të përkthyer dhe gjashtë ushtrime të zgjidhura. Në faqet e fjalorit fjalët lexohen italisht dhe shpjegohen shqip bosht pas boshti, dhe titulli i çdo boshti shkruhet në dërrasë. Zërat janë në `grammatica/audio/`. Indeksi i tyre: `grammatica/index.html`.
+- `assets/` — stili (`style.css`) dhe fotot e mësueses (grua e re pa velo). Në faqen e mësimit ajo lëviz: hap gojën kur flet zëri, dhe dora kalon mes pozicioneve të dërrasës bashkë me rreshtin e shkruar (`gruaja-1-*.jpg` gojë mbyllur, `gruaja-2-*.jpg` gojë hapur, pesë pozicione dore në çdo grup).
+- `audio/` — regjistrimet e shpjegimit (shqip + shembuj italisht).
 
-## النشر على GitHub Pages
+## Publikimi në GitHub Pages
 
 ```bash
 git init
 git add .
-git commit -m "Italian L2 course for Arabic speakers (A1-B1)"
+git commit -m "Italian L2 course for Albanian speakers (A1-B1)"
 git branch -M main
 git remote add origin https://github.com/<USER>/<REPO>.git
 git push -u origin main
 ```
 
-ثم في المستودع: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main / (root) → Save**.
-سيصبح الموقع على `https://<USER>.github.io/<REPO>/`.
+Pastaj në depo: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main / (root) → Save**.
+Faqja do të jetë në `https://<USER>.github.io/<REPO>/`.
 
-## تشغيل محلي
+## Ekzekutimi lokal
 
-افتح `index.html` في المتصفح مباشرةً، أو:
+Hap `index.html` direkt në shfletues, ose:
 
 ```bash
 python3 -m http.server 8000
-# ثم http://127.0.0.1:8000
+# pastaj http://127.0.0.1:8000
 ```
 
-## ملاحظات
+## Shënime
 
-- الصوت مولّد آليًا من نصّ الدرس؛ يمكن استبدال الملفات في `audio/` بتسجيلات بشرية بنفس الأسماء.
-- الصورة في `assets/maestra.jpg` صورة تعليمية مولّدة (غلاف الدرس).
-- حركة المعلمة تعمل في المتصفح عند تشغيل الصوت: صورتان متطابقتان (فم مغلق/فم مفتوح) تتناوبان، وخمس صور لإصبع اليد يختار منها السكربت الموضع الموافق للسطر الحالي على اللوحة. الملفات كلها صور JPEG جاهزة، بلا خدمة خارجية.
+- Zëri është prodhuar automatikisht nga teksti i mësimit; skedarët në `audio/` mund të zëvendësohen me regjistrime njerëzore me të njëjtat emra.
+- Fotot në `assets/` janë imazhe mësimore të prodhuara (grua e re pa velo).
+- Lëvizja e mësueses punon në shfletues kur zëri luan: dy foto të njëjta (gojë mbyllur/gojë hapur) ndërrohen, dhe pesë foto të dorës zgjedh skripti atë që përputhet me rreshtin aktual në dërrasë. Të gjitha skedarët janë JPEG të gatshëm, pa asnjë shërbim të jashtëm.

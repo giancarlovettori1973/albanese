@@ -1,90 +1,99 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="sq" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Imperfetto والفرق الحاسم — الدرس 7</title>
-<meta name="description" content="درس الإيطالية للمتعلمين العرب: القواعد من A1 إلى B1 مع تمارين محلولة.">
+<title>Imperfetto dhe dallimi vendimtar — Mësimi 7</title>
+<meta name="description" content="Mësimi 7 i kursit të italishtes për shqiptarët: rregulla shqip, shembuj italisht dhe ushtrime të zgjidhura.">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 <div class="wrap">
 <header class="top">
-  <strong>الإيطالية للمتعلمين العرب · A1 → B1</strong>
-  <span>Imperfetto والفرق الحاسم — الدرس 7</span>
+  <strong>Italishtja për shqiptarët · A1 → B1</strong>
+  <span>Mësimi 7</span>
 </header>
-
 <div class="hero">
   <div>
-    <div class="tag gold">المستوى A2 — التوسّع · الدرس 7</div>
-    <h1>Imperfetto والفرق الحاسم</h1>
-    <p class="lesson-sub" style="margin-right:0;direction:ltr;text-align:left">الوصف والعادة مقابل الحدث</p>
-    <p style="margin-top:16px">الماضي الناقص هو خلفية القصة: الوصف، العادة، والعمل الذي لم ينته. أما الحدث المنتهي فله ماضٍ آخر.</p>
+    <div class="tag gold">Niveli A2 — zgjerimi · Mësimi 7</div>
+    <h1>Imperfetto dhe dallimi vendimtar</h1>
+    <p class="lesson-sub" style="margin-left:0;direction:ltr;text-align:left">Përshkrimi dhe zakoni kundrejt ngjarjes</p>
+    <p style="margin-top:16px">E pakryera është sfondi i tregimit: përshkrimi, zakoni dhe veprimi që nuk mbaroi. Ngjarja e përfunduar ka të shkuar tjetër.</p>
   </div>
-  <img class="avatar" src="../assets/maestra.jpg" alt="المعلمة أمام السبورة تشرح قواعد الإيطالية">
+  <div class="teacher-photo hero-photo">
+    <img class="chiusa" src="../assets/gruaja-1-3.jpg" alt="Mësuesja para dërrasës shpjegon gramatikën e italishtes">
+    <img class="bocca" src="../assets/gruaja-mouth.png" alt="">
+  </div>
 </div>
 
 <section class="stage">
   <div class="lavagna">
     <div class="board-head">
-      <span class="chalk-title">Imperfetto والفرق الحاسم</span>
-      <span class="chalk-sub">الوصف والعادة مقابل الحدث</span>
+      <span class="chalk-title">Dërrasa e mësueses</span>
+      <span class="chalk-sub">ndiq shkrimin ndërsa flet</span>
     </div>
-    <div class="board-lines" id="boardLines"></div>
-    <div class="board-hint" id="boardHint">اضغط «تشغيل الدرس» لتكتب المعلمة على اللوحة وتشرح بصوتها</div>
+    <div class="board-lines" id="boardLines">
+<div class="line k-t" data-t="0.00">Imperfetto dhe dallimi vendimtar</div>
+<div class="line k-s" data-t="0.00">Përshkrimi dhe zakoni kundrejt ngjarjes</div>
+<div class="line k-r" data-t="7.35">Zgjedhja — parlavo · parlavi · parlava · parlavamo · parlavate · parlavano</div>
+<div class="line k-r" data-t="20.22">Kur e përdorim — Përshkrim në të shkuarën: La casa era grande.</div>
+<div class="line k-x" data-t="37.53">Da bambino andavo a scuola a piedi.</div>
+<div class="line k-x" data-t="39.62">Era tardi e pioveva.</div>
+<div class="line k-x" data-t="41.72">Stavo leggendo quando è arrivato Ahmed.</div>
+<div class="line k-r" data-t="44.63">Zgjidh: fare (io) — imperfetto</div>
+<div class="line k-r" data-t="49.39">Zgjidh: essere (noi) — imperfetto</div>
+<div class="line k-r" data-t="54.16">Zgjidh: Ieri ___ (ho mangiato, mangiavo) una pizza.</div>
+<div class="line k-r" data-t="58.92">Zgjidh: Da bambino ___ (ho giocato, giocavo) sempre fuori.</div>
+<div class="line k-r" data-t="63.68">Plotëso: Mentre ___ (leggere), è squillato il telefono.</div>
+    </div>
+    <div class="board-hint" id="boardHint">Shtyp «Fillo shpjegimin» dhe mësuesja shpjegon dhe shkruan në dërrasë</div>
   </div>
   <aside class="maestra">
-  <div class="teacher-card">
-    <div class="teacher-photo">
-      <img class="chiusa" src="../assets/velo-1-3.jpg" alt="المعلمة بالحجاب تشرح أمام اللوحة">
-      <div class="bocca" style="background-image:url(../assets/velo-2-3.jpg)"></div>
-      <div class="speaking" id="speaking"><span class="dot"></span> تتحدّث الآن</div>
+    <div class="teacher-card">
+      <div class="teacher-photo">
+        <img class="chiusa" src="../assets/gruaja-1-3.jpg" alt="Mësuesja shpjegon gramatikën para dërrasës">
+        <img class="bocca" src="../assets/gruaja-mouth.png" alt="">
+        <div class="speaking" id="speaking"><span class="dot"></span> po flet tani</div>
+      </div>
     </div>
-  </div>
-</aside>
+  </aside>
 </section>
 
 <div class="controls">
-  <button id="playBtn" class="btn" type="button">▶ تشغيل الدرس</button>
+  <button id="playBtn" class="btn" type="button">▶ Fillo shpjegimin</button>
   <audio id="audio" controls preload="metadata" src="../audio/lezione-07.mp3"></audio>
 </div>
 
-<section class="block"><h3>التصريف</h3><ul><li>parlavo · parlavi · parlava · parlavamo · parlavate · parlavano</li><li>شواذ: ero · avevo · facevo · dicevo · bevevo</li></ul></section><section class="block"><h3>متى نستعمله</h3><ul><li>الوصف في الماضي: La casa era grande.</li><li>العادة: Da bambino andavo a scuola a piedi.</li><li>الخلفية مع حدث: Stavo leggendo quando è arrivato Ahmed.</li></ul></section>
+<section class="block"><h3>Zgjedhja</h3><ul><li>parlavo · parlavi · parlava · parlavamo · parlavate · parlavano</li><li>Përjashtime: ero · avevo · facevo · dicevo · bevevo</li></ul></section><section class="block"><h3>Kur e përdorim</h3><ul><li>Përshkrim në të shkuarën: La casa era grande.</li><li>Zakon: Da bambino andavo a scuola a piedi.</li><li>Sfond me ngjarje: Stavo leggendo quando è arrivato Ahmed.</li></ul></section>
 
-<section class="block">
-  <h3>أمثلة</h3>
-  <div class="ex"><div class="it">Da bambino andavo a scuola a piedi.</div><div class="ar">كنت أذهب إلى المدرسة سيرًا في طفولتي.</div></div><div class="ex"><div class="it">Era tardi e pioveva.</div><div class="ar">كان الوقت متأخرًا وكانت تمطر.</div></div><div class="ex"><div class="it">Stavo leggendo quando è arrivato Ahmed.</div><div class="ar">كنت أقرأ عندما وصل أحمد.</div></div>
+<section class="block"><h3>Shembuj</h3>
+<div class="ex"><div class="it">Da bambino andavo a scuola a piedi.</div><div class="ar">Shkoja në shkollë më këmbë kur isha fëmijë.</div></div><div class="ex"><div class="it">Era tardi e pioveva.</div><div class="ar">Ishte vonë dhe po binte shi.</div></div><div class="ex"><div class="it">Stavo leggendo quando è arrivato Ahmed.</div><div class="ar">Po lexoja kur mbërriti Ahmed.</div></div>
 </section>
 
-<section class="block">
-  <h3>تمارين — أكمل ثم تحقّق</h3>
-  <ol class="drills"><li>صرّف: fare (io) — imperfetto<details><summary>الحل</summary><div class="ans">facevo.</div></details></li><li>صرّف: essere (noi) — imperfetto<details><summary>الحل</summary><div class="ans">eravamo.</div></details></li><li>اختر: Ieri ___ (ho mangiato / mangiavo) una pizza.<details><summary>الحل</summary><div class="ans">ho mangiato — حدث منتهٍ.</div></details></li><li>اختر: Da bambino ___ (ho giocato / giocavo) sempre fuori.<details><summary>الحل</summary><div class="ans">giocavo — عادة.</div></details></li><li>أكمل: Mentre ___ (leggere), è squillato il telefono.<details><summary>الحل</summary><div class="ans">leggevo.</div></details></li></ol>
+<section class="block"><h3>Ushtrime — plotëso dhe verifiko</h3>
+<ol class="drills"><li>Zgjidh: fare (io) — imperfetto<details><summary>Zgjidhja</summary><div class="ans">facevo.</div></details></li><li>Zgjidh: essere (noi) — imperfetto<details><summary>Zgjidhja</summary><div class="ans">eravamo.</div></details></li><li>Zgjidh: Ieri ___ (ho mangiato / mangiavo) una pizza.<details><summary>Zgjidhja</summary><div class="ans">ho mangiato — ngjarje e përfunduar.</div></details></li><li>Zgjidh: Da bambino ___ (ho giocato / giocavo) sempre fuori.<details><summary>Zgjidhja</summary><div class="ans">giocavo — zakon.</div></details></li><li>Plotëso: Mentre ___ (leggere), è squillato il telefono.<details><summary>Zgjidhja</summary><div class="ans">leggevo.</div></details></li></ol>
 </section>
 
 <nav class="nav">
-  <a href="06-passato-prossimo.html">→ الماضي القريب</a>
-  <a href="../index.html">الفهرس</a>
-  <a href="../grammatica/index.html">القواعد</a>
-  <a href="08-pronomi.html">الضمائر: lo, la, gli, ne, ci ←</a>
+  <a href="06-passato-prossimo.html">← E kryera e afërt (passato prossimo)</a>
+  <a href="../index.html">Indeksi</a>
+  <a href="08-pronomi.html">Përemrat: lo, la, gli, ne, ci →</a>
 </nav>
 
-<script>
+<footer>Kursi i italishtes L2 për shqiptarët — gramatikë · shembuj · ushtrime. Përmbajtja është mësimore, imazhet dhe zërat janë të prodhuar për kursin.</footer>
+</div>
+<script id="gram-player">
 (function(){
-  var CUES = [[0.0, "Imperfetto: خلفية القصة", "t"], [5.9, "parlavo · parlavi · parlava · parlavamo", "x"], [9.0, "العادة في الماضي", "r"], [13.4, "da bambino andavo a scuola a piedi", "x"], [16.2, "حدث ≠ خلفية", "r"], [19.1, "جملة تجمع الاثنين", "r"], [29.8, "stavo leggendo quando è arrivato Ahmed", "x"]];
+  var CUES = [[0.0, "Imperfetto dhe dallimi vendimtar", "t"], [0.0, "Përshkrimi dhe zakoni kundrejt ngjarjes", "s"], [7.35, "Zgjedhja — parlavo · parlavi · parlava · parlavamo · parlavate · parlavano", "r"], [20.22, "Kur e përdorim — Përshkrim në të shkuarën: La casa era grande.", "r"], [37.53, "Da bambino andavo a scuola a piedi.", "x"], [39.62, "Era tardi e pioveva.", "x"], [41.72, "Stavo leggendo quando è arrivato Ahmed.", "x"], [44.63, "Zgjidh: fare (io) — imperfetto", "r"], [49.39, "Zgjidh: essere (noi) — imperfetto", "r"], [54.16, "Zgjidh: Ieri ___ (ho mangiato, mangiavo) una pizza.", "r"], [58.92, "Zgjidh: Da bambino ___ (ho giocato, giocavo) sempre fuori.", "r"], [63.68, "Plotëso: Mentre ___ (leggere), è squillato il telefono.", "r"]];
   var box = document.getElementById('boardLines');
   var hint = document.getElementById('boardHint');
   var audio = document.getElementById('audio');
   var btn = document.getElementById('playBtn');
-  var sp = document.getElementById('speaking');
-  var stage = document.querySelector('.maestra');
-  var els = [];
-  CUES.forEach(function(c){
-    var e = document.createElement('div');
-    e.className = 'line k-' + c[2];
-    e.textContent = c[1];
-    e.title = 'انتقل إلى هذه اللحظة';
-    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, c[0] + 0.05); });
-    box.appendChild(e); els.push(e);
+  if (!box || !audio || !btn) { return; }
+  var els = [].slice.call(box.children);
+  els.forEach(function(e, i){
+    e.title = 'Kalo te ky moment';
+    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, CUES[i][0] + 0.05); });
   });
   function sync(){
     var t = audio.currentTime, idx = -1;
@@ -94,64 +103,52 @@
       els[j].classList.toggle('active', j === idx);
     }
   }
-  btn.addEventListener('click', function(){
-    if (audio.paused) { audio.play(); } else { audio.pause(); }
-  });
-  audio.addEventListener('play', function(){
-    btn.textContent = '⏸ إيقاف';
-    hint.style.display = 'none';
-    sp.classList.add('on'); stage.classList.add('live');
-  });
-  audio.addEventListener('pause', function(){
-    btn.textContent = '▶ تشغيل الدرس';
-    sp.classList.remove('on'); stage.classList.remove('live');
-  });
+  btn.addEventListener('click', function(){ if (audio.paused) { audio.play(); } else { audio.pause(); } });
+  audio.addEventListener('play', function(){ btn.textContent = '⏸ Ndalo'; if (hint) { hint.style.display = 'none'; } });
+  audio.addEventListener('pause', function(){ btn.textContent = '▶ Fillo shpjegimin'; });
   audio.addEventListener('timeupdate', sync);
   audio.addEventListener('seeked', sync);
   audio.addEventListener('loadedmetadata', sync);
   audio.addEventListener('ended', function(){
-    hint.style.display = 'block';
-    hint.textContent = 'انتهى شرح المعلمة — حلّ التمارين الآن';
+    if (hint) { hint.style.display = 'block'; hint.textContent = 'Shpjegimi mbaroi — zgjidhi tani ushtrimet'; }
   });
+  box.classList.add('live');
   sync();
 })();
-</script>
 
-<footer>درس الإيطالية L2 للمتعلمين العرب — قواعد · أمثلة · تمارين. المحتوى تعليمي، والصور والأصوات مولّدة للدرس.</footer>
-</div>
-<script id="teacher-sync">
 (function(){
-  var audio = document.querySelector('audio');
-  var box = document.querySelector('.teacher-photo');
-  if (!audio || !box) { return; }
-  var closed = box.querySelector('img.chiusa');
-  var bocca = box.querySelector('.bocca');
-  if (!closed || !bocca) { return; }
-
-  var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
-  var N = 5, shown = 3, current = 3, level = 0, lastLine = 0, last = 0;
+  var audio = document.getElementById('audio');
+  var boxes = [].slice.call(document.querySelectorAll('.teacher-photo'));
+  if (!audio || !boxes.length) { return; }
+  var items = [], N = 5;
+  boxes.forEach(function(box){
+    var closed = box.querySelector('img.chiusa');
+    var bocca = box.querySelector('.bocca');
+    if (!closed || !bocca) { return; }
+    var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
+    new Image().src = base + '-mouth.png';
+    items.push({closed: closed, bocca: bocca, base: base, shown: 3, current: 3, level: 0});
+  });
+  if (!items.length) { return; }
+  for (var k = 1; k <= 2; k++) {
+    items.forEach(function(it){
+      for (var j = 1; j <= N; j++) { new Image().src = it.base + '-' + k + '-' + j + '.jpg'; }
+    });
+  }
   var lines = [].slice.call(document.querySelectorAll('#boardLines .line'));
   var board = document.querySelector('.lavagna');
   var badge = document.getElementById('speaking');
-
-  for (var k = 1; k <= 2; k++) {
-    for (var j = 1; j <= N; j++) { new Image().src = base + '-' + k + '-' + j + '.jpg'; }
-  }
-
-  var ENV = null, RATE = 25;
+  var ENV = null, RATE = 25, lastLine = 0, last = 0;
   try {
-    var raw = atob('AAAgrNzq/////+/Yv6ny////++PIwbydc1aLupp8YFKqu8HAvLqokYB2eK2hgmlSPjArs8HDwbivq52KfHBlYX6rtqShtKN6X06Hn7nJxLWsoZGBdGxlY47//+nax7ixrq2efGyPuLOyu8To4/b/////99irf3NrYVhZXFlUTDkpHRUPCwgFBAICAQEAAAAAAAAAAAAAAHf////fvIpqVklEbM/VuabTzrqnnJu3uqOIamWCw761rKacl5WMl7HK+PXr4tCvoI2Cc1hDNEJraVxINCUbEw4KBwUDAgEBAQAAAAAAAAI0z9i4pqTq//v14K+Yi3ZcQzEjGRINCmmonIV8ksvSzce7nH90aFU/LiEXEQwJSrPFpZKRw9zX0LiSgXBfSDQmGxMOCgil5Miwpcy+mJSKe29pZF1OOioeFQ8LCAUEAwIBAQAAAAAAAAAAAAAALP//////2KF4b4mCfnyruPD///zavaqknqamoJiQkI+FhIWCe29obnFcRTk3Wl1ZTTkpHRUPCwgFBAMCAQEAAAAAAANEQIzJxqao//Tizbn///Di3dvPvbKY6f/1x/HzyaeAZMT//fTv1KB7ccrGvKiMdmpeTDcoHBQOCgcFBAICAQEAAAAAAAAAAAAAACXA9v/x59upgWJOn5qDdlhAMTh5fHRcQzAjGRINCQYFBAqwtJqAZGKhkGtPcLzUzJxyU0NeuLSvk3hjVGpveoyzzseriIDS19DErpeId2NRRkqotrC7rIFfR1mvsaSBXUMwIxkSDQkGBAMtnsPJxb6ylnt56/bXnIHTx6B5XEaa1dLBkW1sqbarkHWSy8fFua6ljm5bS3uZoYJiS0mYjX11cGtUQD1VU0s6Kh4VDwsIBQQDAgEBAAAAAAAAAAAAAAA3bGiRyLaytavBzsioe11/vPv//+uyhL/WvaSg///+6dbEuru6uKqBX1b///rgxLGlnZOIgHVkSTUmGxMOCgcFAwIBAQEAAAAAAAkhHBn7/ci7//bo//7SqJ3//+/hv//qsZHj08SkttLT3dCtp8uv0P/2vpupo5SLh4F6bFlTVEg1JhsUDgoHBQMCAgEBAAAAAAAAAAA=');
+    var raw = atob('AAABAgJh9/zpt5F26//////huJJsaXRtYk49LyMZEg0JBgQDAgEBAAAAAAAAAAECAm3///K8t9W+j26m//3DkHbf//HR0Ni1k8/N0s3u//////rSuejf1rWvqqCHcnBuZVpLOysfFhALCAYEAwIBAQAAAAAAAAEBASrGvYyAxbWIeKX///758eXRwrmZe2VUQzSN+v/74eXcwpWAjLylf2aInJePhnxlTToqKHJ6a2FLRZH+//////rdqX1nWkyrppNsaLDk+////OK/vbqijLu3kHF11fP0+//zu5Z7psTd2rWWppSTjoZ+dm1jVUU0JhsTDgoHBQMCAgEBAAAAAAAAAQIDqMavkP7///79+/Tv5K2OtJNvWL3HwKO41/Xz7dqlhofBr4iDfWxbQ0OW5t7NoHVejI+HeVtVVEc5Kh8WEAsIBgQDAgEBAAAAAAAAAAECCiUkybCOcl9P9//////htY1xw8C0louFe2tWQTEjGkmjoZyXp7O6qpXUzqB9j7S/s7GurJuV2s2ae4+Tl4+UmJ2ZhpysonxacZqYkpyYkXiJorS8z83GnXKIsK6lpaGVfJSZoIlqopZuXJ2ln5uXkX5zdXFvaGFYSzwsIBcQDAgGBAMCAQEAAAAAAAABAQFz0c3MxLCUeFlwuLKlmIlyVj8uIhlp5vX////uspu7pLvayKbZ0qN7cs7HmXpp0ruo3uK/mrPVrIVuvti4r93Ws5Cxrp+Jh4R8aF5bUkU0JhsTDgoHBQMCAgEBAAAAAAAAAQIGJC6+s45zY1z//////+itjdHl4trEkYu4oH2esq6mnZaOhHVfSDUmKo+EcmpXTVX//////+61mZF7aVBNV5yVjod/d21fSjcoHnWNuri1jmxYnsXBm3tttJ2OuLu5t7KWeIKLhoB5b2VYT0IyJBoTDQkHBQMCAQEAAAAAAAAAAgIETUig59qtfnCGg3xzY047KyFkW9jRyKuNysnNy7K+6vL79ue3i7HAw7qrqKacgpi/sYR0fm9dTTkyrc3QwrioimxsYEdQrKmhjXNsZllFMyUaEw0KBwUDAgEBAQAAAAAAAQIDGzQtJsr////////47tivm6ifk4l+dGtfSzkrHxwpJDez1dGyv//15N7j06yId/Lx7d/W1a+EbF7Hz9TSzLPJu42LnZi0p4eTl5iDaoiGamNsYlJ4fHVsYU88LCAXEAwIBgQDAgEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAUicxP/13f/////7+P//+f//9en17Onjxv/03MeqgGf//u7g08SbcV7f0riojHqQgWhNOCgdFQ8MCwrM+uvn1qWA3v//69a/wv//6q6O7eXI++7Qq5+McVZBMSQaEg4MQkg3t/nl1efc3dXEn7z57d7y69zUq4Wz/fz/8f/08ebRuLWb3tahgdDPuopvd6SUiXddV1E/MSQaEw0JBwUDAgEBAAAAAAAAAAABAQJ4k35qT0VC///////3xJCLlo+IfnZsW0c1Jx0WSEtFQDzV8uCzhmNINCgkhc7KyMK/tZRtTzy8///37Nq7m3pbQjBpramTe6ibelxt1M6dcoDAua2PcVNKqvr48+7fy6eDo6Ode2JoYlE9LSIZEkpNRj89teDSrYNhRzMlRrCigGdWSJvVy8C2q5RvUU2qy87W5OHZv5FqTZytpYKAnItpUarRvYxvoqmjkXRXSkLj9/Ht49G5im5icYaBe2VSWFVHNigeFhJTTkRBXe/t0qN6WUEvJMv///788vDz6cuacVNDl9fSz9HKwreXlqqimX5odH11YEg1Wpyal5eKeL22raWQe4+Nf2FIND3L9/jx5s6bfLGzqYlrVVBWT0Q0JxwUDgoHBQMCAgEBAAAAAAAAAAEBGa6egmtPSEj///////zEm5qnmXJqfHhpT0VmX047LCEYJV5WTEdI6ejTp35dRDFAT8zHxKqNw8bCxLmkz9nh3dTLuI1oTDx62NSyjIvRv45zcpuVd2SIj4dwVEE2MrO4onpjeY+MeHV2bVlDMioqKZ26uZ2AyL+Vb1h+opiOhXhsW0k3KB0VDwoHBQQCAgEBAAAAAAAAAgEKq5+FcFRLSv///////8qUqrCmlHdcRFddUD4uIhkifN3bsYdrWkptaV5LOSofQrrj5vHy6beXq8e5kGxkhcTItJFyY8TCvbexp4xpTT85NTLx/u3m2ciWesrIvOLcuolxwLWurJVwVlZ9enJpYFJBMSMZEg0JBgQDAgEBAAAAAAAAAA==');
     ENV = new Uint8Array(raw.length);
     for (var i = 0; i < raw.length; i++) { ENV[i] = raw.charCodeAt(i); }
   } catch (e) { ENV = null; }
-
-  function loadHand(){
-    if (shown === current) { return; }
-    shown = current;
-    closed.src = base + '-1-' + current + '.jpg';
-    bocca.style.backgroundImage = 'url("' + base + '-2-' + current + '.jpg")';
+  function loadHand(it){
+    if (it.shown === it.current) { return; }
+    it.shown = it.current;
+    it.closed.src = it.base + '-1-' + it.current + '.jpg';
   }
-
   function frameIndex(){
     if (!board) { return 3; }
     var el = null;
@@ -161,32 +158,48 @@
     if (!el) { return 3; }
     var b = board.getBoundingClientRect();
     var r = el.getBoundingClientRect();
-    var p = ((r.top + r.height / 2) - b.top) / b.height;
+    var p = ((r.top + r.height / 2) - b.top) / Math.max(1, b.height);
     p = Math.min(1, Math.max(0, p));
     return Math.min(N, Math.max(1, Math.round(p * (N - 1)) + 1));
   }
-
+  function speaking(){
+    return !audio.paused && !audio.ended && audio.currentTime > 0.02;
+  }
+  function mouthLevel(){
+    if (!speaking() || !ENV) { return 0; }
+    var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
+    return Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
+  }
+  function step(dt, ts){
+    var playing = speaking();
+    if (badge) { badge.classList.toggle('on', playing); }
+    var target = mouthLevel();
+    var k = target > items[0].level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
+    if (playing && ts - lastLine > 450) {
+      lastLine = ts;
+      var frame = frameIndex();
+      items.forEach(function(it){ it.current = frame; });
+    }
+    items.forEach(function(it){
+      it.level += (target - it.level) * k;
+      it.bocca.style.opacity = it.level.toFixed(3);
+      loadHand(it);
+    });
+  }
   function tick(ts){
     var dt = last ? Math.min(100, ts - last) : 16;
     last = ts;
-    var playing = !audio.paused && !audio.ended && audio.currentTime > 0.02;
-    if (badge) { badge.classList.toggle('on', playing); }
-
-    var target = 0;
-    if (playing && ENV) {
-      var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
-      target = Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
-    }
-    var k = target > level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
-    level += (target - level) * k;
-    bocca.style.opacity = level.toFixed(3);
-
-    if (playing && ts - lastLine > 450) { lastLine = ts; current = frameIndex(); }
-    loadHand();
+    step(dt, ts);
     requestAnimationFrame(tick);
   }
+  audio.addEventListener('timeupdate', function(){ step(250, performance.now()); });
+  audio.addEventListener('seeked', function(){
+    items.forEach(function(it){ it.level = 0; });
+    step(16, performance.now());
+  });
   requestAnimationFrame(tick);
 })();
 </script>
+
 </body>
 </html>

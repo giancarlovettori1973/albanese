@@ -1,90 +1,99 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="sq" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الأسماء والصفات — الدرس 3</title>
-<meta name="description" content="درس الإيطالية للمتعلمين العرب: القواعد من A1 إلى B1 مع تمارين محلولة.">
+<title>Emrat dhe mbiemrat — Mësimi 3</title>
+<meta name="description" content="Mësimi 3 i kursit të italishtes për shqiptarët: rregulla shqip, shembuj italisht dhe ushtrime të zgjidhura.">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 <div class="wrap">
 <header class="top">
-  <strong>الإيطالية للمتعلمين العرب · A1 → B1</strong>
-  <span>الأسماء والصفات — الدرس 3</span>
+  <strong>Italishtja për shqiptarët · A1 → B1</strong>
+  <span>Mësimi 3</span>
 </header>
-
 <div class="hero">
   <div>
-    <div class="tag gold">المستوى A1 — الأساس · الدرس 3</div>
-    <h1>الأسماء والصفات</h1>
-    <p class="lesson-sub" style="margin-right:0;direction:ltr;text-align:left">الجمع والاتفاق والشواذ</p>
-    <p style="margin-top:16px">النهاية ترشدك إلى الجنس والجمع، والصفة تتبع الاسم في الجنس والعدد وتأتي بعده عادةً.</p>
+    <div class="tag gold">Niveli A1 — bazat · Mësimi 3</div>
+    <h1>Emrat dhe mbiemrat</h1>
+    <p class="lesson-sub" style="margin-left:0;direction:ltr;text-align:left">Shumësi, pajtimi dhe përjashtimet</p>
+    <p style="margin-top:16px">Mbaresa të drejton te gjinia dhe shumësi, dhe mbiemri ndjek emrin në gjini dhe numër dhe vjen zakonisht pas tij.</p>
   </div>
-  <img class="avatar" src="../assets/maestra.jpg" alt="المعلمة أمام السبورة تشرح قواعد الإيطالية">
+  <div class="teacher-photo hero-photo">
+    <img class="chiusa" src="../assets/gruaja-1-3.jpg" alt="Mësuesja para dërrasës shpjegon gramatikën e italishtes">
+    <img class="bocca" src="../assets/gruaja-mouth.png" alt="">
+  </div>
 </div>
 
 <section class="stage">
   <div class="lavagna">
     <div class="board-head">
-      <span class="chalk-title">الأسماء والصفات</span>
-      <span class="chalk-sub">الجمع والاتفاق والشواذ</span>
+      <span class="chalk-title">Dërrasa e mësueses</span>
+      <span class="chalk-sub">ndiq shkrimin ndërsa flet</span>
     </div>
-    <div class="board-lines" id="boardLines"></div>
-    <div class="board-hint" id="boardHint">اضغط «تشغيل الدرس» لتكتب المعلمة على اللوحة وتشرح بصوتها</div>
+    <div class="board-lines" id="boardLines">
+<div class="line k-t" data-t="0.00">Emrat dhe mbiemrat</div>
+<div class="line k-s" data-t="0.00">Shumësi, pajtimi dhe përjashtimet</div>
+<div class="line k-r" data-t="7.85">Shumësi — ‏-o ← i (libro → libri) · -a ← e (casa → case) · -e ← i (chiave →…</div>
+<div class="line k-r" data-t="21.58">Pajtimi i mbiemrit — Mbiemri merr gjininë dhe numrin e emrit: un libro nuovo · una casa…</div>
+<div class="line k-x" data-t="39.95">due ragazze italiane</div>
+<div class="line k-x" data-t="41.51">un problema difficile</div>
+<div class="line k-x" data-t="43.07">le mani pulite</div>
+<div class="line k-r" data-t="45.32">Shumëso: la chiave</div>
+<div class="line k-r" data-t="48.33">Shumëso: il problema</div>
+<div class="line k-r" data-t="51.34">Shumëso: l uomo</div>
+<div class="line k-r" data-t="54.35">Korrigjo: due ragazze italiano</div>
+<div class="line k-r" data-t="57.36">Shto mbiemrin: una casa (i madh)</div>
+    </div>
+    <div class="board-hint" id="boardHint">Shtyp «Fillo shpjegimin» dhe mësuesja shpjegon dhe shkruan në dërrasë</div>
   </div>
   <aside class="maestra">
-  <div class="teacher-card">
-    <div class="teacher-photo">
-      <img class="chiusa" src="../assets/velo-1-3.jpg" alt="المعلمة بالحجاب تشرح أمام اللوحة">
-      <div class="bocca" style="background-image:url(../assets/velo-2-3.jpg)"></div>
-      <div class="speaking" id="speaking"><span class="dot"></span> تتحدّث الآن</div>
+    <div class="teacher-card">
+      <div class="teacher-photo">
+        <img class="chiusa" src="../assets/gruaja-1-3.jpg" alt="Mësuesja shpjegon gramatikën para dërrasës">
+        <img class="bocca" src="../assets/gruaja-mouth.png" alt="">
+        <div class="speaking" id="speaking"><span class="dot"></span> po flet tani</div>
+      </div>
     </div>
-  </div>
-</aside>
+  </aside>
 </section>
 
 <div class="controls">
-  <button id="playBtn" class="btn" type="button">▶ تشغيل الدرس</button>
+  <button id="playBtn" class="btn" type="button">▶ Fillo shpjegimin</button>
   <audio id="audio" controls preload="metadata" src="../audio/lezione-03.mp3"></audio>
 </div>
 
-<section class="block"><h3>الجمع</h3><ul><li>‏-o ← i (libro → libri) · -a ← e (casa → case) · -e ← i (chiave → chiavi)</li><li>شواذ مهمة: il problema → i problemi · la mano → le mani · l&#x27;uomo → gli uomini</li></ul></section><section class="block"><h3>اتفاق الصفة</h3><ul><li>الصفة تأخذ جنس الاسم وعدده: un libro nuovo · una casa nuova · due ragazze italiane</li><li>صفات تنتهي بـ e لا تتغيّر بين المذكر والمؤنث: un ragazzo gentile · una ragazza gentile</li></ul></section>
+<section class="block"><h3>Shumësi</h3><ul><li>‏-o ← i (libro → libri) · -a ← e (casa → case) · -e ← i (chiave → chiavi)</li><li>Përjashtime të rëndësishme: il problema → i problemi · la mano → le mani · l’uomo → gli uomini</li></ul></section><section class="block"><h3>Pajtimi i mbiemrit</h3><ul><li>Mbiemri merr gjininë dhe numrin e emrit: un libro nuovo · una casa nuova · due ragazze italiane</li><li>Mbiemra që mbarojnë me -e nuk ndryshojnë mes mashkullorit dhe femërores: un ragazzo gentile · una ragazza gentile</li></ul></section>
 
-<section class="block">
-  <h3>أمثلة</h3>
-  <div class="ex"><div class="it">due ragazze italiane</div><div class="ar">فتاتان إيطاليتان</div></div><div class="ex"><div class="it">un problema difficile</div><div class="ar">مشكلة صعبة</div></div><div class="ex"><div class="it">le mani pulite</div><div class="ar">الأيدي النظيفة</div></div>
+<section class="block"><h3>Shembuj</h3>
+<div class="ex"><div class="it">due ragazze italiane</div><div class="ar">Dy vajza italiane</div></div><div class="ex"><div class="it">un problema difficile</div><div class="ar">Një problem i vështirë</div></div><div class="ex"><div class="it">le mani pulite</div><div class="ar">Duart e pastra</div></div>
 </section>
 
-<section class="block">
-  <h3>تمارين — أكمل ثم تحقّق</h3>
-  <ol class="drills"><li>اجمع: la chiave<details><summary>الحل</summary><div class="ans">le chiavi.</div></details></li><li>اجمع: il problema<details><summary>الحل</summary><div class="ans">i problemi.</div></details></li><li>اجمع: l&#x27;uomo<details><summary>الحل</summary><div class="ans">gli uomini.</div></details></li><li>صحّح: due ragazze italiano<details><summary>الحل</summary><div class="ans">due ragazze italiane.</div></details></li><li>أضف الصفة: una casa (كبير)<details><summary>الحل</summary><div class="ans">una casa grande.</div></details></li></ol>
+<section class="block"><h3>Ushtrime — plotëso dhe verifiko</h3>
+<ol class="drills"><li>Shumëso: la chiave<details><summary>Zgjidhja</summary><div class="ans">le chiavi.</div></details></li><li>Shumëso: il problema<details><summary>Zgjidhja</summary><div class="ans">i problemi.</div></details></li><li>Shumëso: l’uomo<details><summary>Zgjidhja</summary><div class="ans">gli uomini.</div></details></li><li>Korrigjo: due ragazze italiano<details><summary>Zgjidhja</summary><div class="ans">due ragazze italiane.</div></details></li><li>Shto mbiemrin: una casa (i madh)<details><summary>Zgjidhja</summary><div class="ans">una casa grande.</div></details></li></ol>
 </section>
 
 <nav class="nav">
-  <a href="02-articoli.html">→ أدوات التعريف والتنكير</a>
-  <a href="../index.html">الفهرس</a>
-  <a href="../grammatica/index.html">القواعد</a>
-  <a href="04-essere-avere.html">essere و avere ←</a>
+  <a href="02-articoli.html">← Nyjet e shquara dhe të pashquara</a>
+  <a href="../index.html">Indeksi</a>
+  <a href="04-essere-avere.html">essere dhe avere →</a>
 </nav>
 
-<script>
+<footer>Kursi i italishtes L2 për shqiptarët — gramatikë · shembuj · ushtrime. Përmbajtja është mësimore, imazhet dhe zërat janë të prodhuar për kursin.</footer>
+</div>
+<script id="gram-player">
 (function(){
-  var CUES = [[0.0, "الأسماء والصفات", "t"], [7.4, "-o ← i · -a ← e · -e ← i", "r"], [12.4, "libro → libri", "x"], [14.4, "casa → case", "x"], [19.6, "la chiave → le chiavi", "x"], [21.6, "شواذ", "r"], [25.4, "il problema · la mano · gli uomini", "x"], [28.0, "الصفة تتبع الاسم", "r"], [30.8, "due ragazze italiane", "x"]];
+  var CUES = [[0.0, "Emrat dhe mbiemrat", "t"], [0.0, "Shumësi, pajtimi dhe përjashtimet", "s"], [7.85, "Shumësi — ‏-o ← i (libro → libri) · -a ← e (casa → case) · -e ← i (chiave →…", "r"], [21.58, "Pajtimi i mbiemrit — Mbiemri merr gjininë dhe numrin e emrit: un libro nuovo · una casa…", "r"], [39.95, "due ragazze italiane", "x"], [41.51, "un problema difficile", "x"], [43.07, "le mani pulite", "x"], [45.32, "Shumëso: la chiave", "r"], [48.33, "Shumëso: il problema", "r"], [51.34, "Shumëso: l uomo", "r"], [54.35, "Korrigjo: due ragazze italiano", "r"], [57.36, "Shto mbiemrin: una casa (i madh)", "r"]];
   var box = document.getElementById('boardLines');
   var hint = document.getElementById('boardHint');
   var audio = document.getElementById('audio');
   var btn = document.getElementById('playBtn');
-  var sp = document.getElementById('speaking');
-  var stage = document.querySelector('.maestra');
-  var els = [];
-  CUES.forEach(function(c){
-    var e = document.createElement('div');
-    e.className = 'line k-' + c[2];
-    e.textContent = c[1];
-    e.title = 'انتقل إلى هذه اللحظة';
-    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, c[0] + 0.05); });
-    box.appendChild(e); els.push(e);
+  if (!box || !audio || !btn) { return; }
+  var els = [].slice.call(box.children);
+  els.forEach(function(e, i){
+    e.title = 'Kalo te ky moment';
+    e.addEventListener('click', function(){ audio.currentTime = Math.max(0, CUES[i][0] + 0.05); });
   });
   function sync(){
     var t = audio.currentTime, idx = -1;
@@ -94,64 +103,52 @@
       els[j].classList.toggle('active', j === idx);
     }
   }
-  btn.addEventListener('click', function(){
-    if (audio.paused) { audio.play(); } else { audio.pause(); }
-  });
-  audio.addEventListener('play', function(){
-    btn.textContent = '⏸ إيقاف';
-    hint.style.display = 'none';
-    sp.classList.add('on'); stage.classList.add('live');
-  });
-  audio.addEventListener('pause', function(){
-    btn.textContent = '▶ تشغيل الدرس';
-    sp.classList.remove('on'); stage.classList.remove('live');
-  });
+  btn.addEventListener('click', function(){ if (audio.paused) { audio.play(); } else { audio.pause(); } });
+  audio.addEventListener('play', function(){ btn.textContent = '⏸ Ndalo'; if (hint) { hint.style.display = 'none'; } });
+  audio.addEventListener('pause', function(){ btn.textContent = '▶ Fillo shpjegimin'; });
   audio.addEventListener('timeupdate', sync);
   audio.addEventListener('seeked', sync);
   audio.addEventListener('loadedmetadata', sync);
   audio.addEventListener('ended', function(){
-    hint.style.display = 'block';
-    hint.textContent = 'انتهى شرح المعلمة — حلّ التمارين الآن';
+    if (hint) { hint.style.display = 'block'; hint.textContent = 'Shpjegimi mbaroi — zgjidhi tani ushtrimet'; }
   });
+  box.classList.add('live');
   sync();
 })();
-</script>
 
-<footer>درس الإيطالية L2 للمتعلمين العرب — قواعد · أمثلة · تمارين. المحتوى تعليمي، والصور والأصوات مولّدة للدرس.</footer>
-</div>
-<script id="teacher-sync">
 (function(){
-  var audio = document.querySelector('audio');
-  var box = document.querySelector('.teacher-photo');
-  if (!audio || !box) { return; }
-  var closed = box.querySelector('img.chiusa');
-  var bocca = box.querySelector('.bocca');
-  if (!closed || !bocca) { return; }
-
-  var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
-  var N = 5, shown = 3, current = 3, level = 0, lastLine = 0, last = 0;
+  var audio = document.getElementById('audio');
+  var boxes = [].slice.call(document.querySelectorAll('.teacher-photo'));
+  if (!audio || !boxes.length) { return; }
+  var items = [], N = 5;
+  boxes.forEach(function(box){
+    var closed = box.querySelector('img.chiusa');
+    var bocca = box.querySelector('.bocca');
+    if (!closed || !bocca) { return; }
+    var base = closed.getAttribute('src').replace(/-1-\d\.jpg$/, '');
+    new Image().src = base + '-mouth.png';
+    items.push({closed: closed, bocca: bocca, base: base, shown: 3, current: 3, level: 0});
+  });
+  if (!items.length) { return; }
+  for (var k = 1; k <= 2; k++) {
+    items.forEach(function(it){
+      for (var j = 1; j <= N; j++) { new Image().src = it.base + '-' + k + '-' + j + '.jpg'; }
+    });
+  }
   var lines = [].slice.call(document.querySelectorAll('#boardLines .line'));
   var board = document.querySelector('.lavagna');
   var badge = document.getElementById('speaking');
-
-  for (var k = 1; k <= 2; k++) {
-    for (var j = 1; j <= N; j++) { new Image().src = base + '-' + k + '-' + j + '.jpg'; }
-  }
-
-  var ENV = null, RATE = 25;
+  var ENV = null, RATE = 25, lastLine = 0, last = 0;
   try {
-    var raw = atob('AAAEFbP/+vft3824noVwW8PSyLiWd4O6nnRXjoyFe47H19PP+//////4//vfvJ2Fg3pbQzAwlpiKhpvu//fXpHdds7m4r6e/7ebKon2n///117qXcFNKZGiXlIloSzYnHBQOCgcon+Ps7f////v21qqZmrjM4tzRxphvWJe5tYxmTYK5pYZ9e2i7ybe1v5VtVIeZk4d9dW5lTjorH0NkaGVfVk0+LSEXEQwIBgQDAgEBAAAAAAAAAAAAAAADcc3m////8dLIt4tptK6ilJSxramghnBgnqqhk4JnSzcoHhyjwru2y/7/8s+sjZmVcFE9e7a0sczZ/PPdyL23q5aFcWiv9///79nFp42Rw9LOvqyhoZ+Ue1tCLyMrSE1eYV9ZUUIvIhgRDAkGBAMCAQEAAAAAAAAAAAAAACVqc53X1LGbmZCFcllALiEYEQ1acevm0auXgXBdRTIkGhINCQcFAwIBAQAAAAAAAABLxP//+vf////tz8eugG+/tKCVnqimnYd0Z6inoJN9XkUyJBt60ujfz66Yx///58SZgan////57M6Yblez3f//7dO9tbeuoI18Z2Oq8f//59PGso6FqbnJwbiknZ+dk4JkSTUnHTtbXVpWUEQyJBoSDQkHBQMCAQEAAAAAAAAAAAAAAAAEU+/u5+LDnIyId2FHNCUaEw0X3v/13a6IcmJNOCgdFQ8KBwUEAgIBAQAAAAAAADO+/f/+/P///+zQybGEZ7y0o5iip6KYgGhhoqqjknNTPCwgccTIxLmdioXh9///8+LQupeJr83OxLikqaifi2lMOCkfS1dWVFJRUEs+LSAXEQwIBgQDAgEBAAAAAAAAAAAAAAA8Yoe6o3tfhv/77+Gxn453WkEvIhhGffPcpH181cu4nXtsXUs3JxwUDgoHBQMCAgEBAAAAAAAAAAAAAABEu/b98M+jeGqjiWdZ////6ruYjoZ7aE07uPP///7ElJmIbllIOCyCo5V6eXRjVFBXU05IOysfFhALCAYEAwIBAQAAAAAAAAJknZqPb1ek//fJwNn69OHCqZeHc1pBLyIYP1x2dXOBj4+Jgnx5d2lTPCsfFjxkksSyqcTHsZmKf3VsYVE8Kx8WEAsIBgQDAgEBAAAAAAAAAAAAAAAIsNLv6Natj3hnV+/PnHegm3VZaImCZ0xQp49qXpCNoZuVk6q3ubWhgmdSQXF8eXFmUTsqHhYPCwgFBAMCAQEAAAAAAChOTEu23/L//N//9MbM//S5k3uvyLaLpeHKtK6tqJeHe3BnWkIwIhkSDQkGBAMCAQEAAAAA');
+    var raw = atob('AAABAgJZ9f/nt5J44P/////2uJR9c3FoWkk3KB0VDwoHBQQCAgEBAAAAAAAAAQECiP////////zkv6eZ5+Dbzqq4vLSqnI+CdmVOOysfFhALCAYEAwIBAQAAAAAAAAABAgWLmo6vudL9/Nemf83KmZHLp5aUx7mNdcnp+e+3qamTd2LI5u7x7ePWvqOiln1oVXqOiXRfUFKXjHpgSDUrWJKOlY1/zf//////+O/bsLPb0p9/XpXN1dzb2dPKvrGiiW5cwObo7Ovgvqqkm5iiscvQ1dzYxqOGgKyih3TU9ffpvZChnX1siKy3truxjmlNQ4B7aVVALzJuZVhHNSccFA4KBwUDAgIBAQAAAAAAAAECCSQnzraTdmJT9P/////XrIiDnZuPcVxNdnRpVT8uIhgShv////TQyezgxJhwVnyg6v/PsePs2cS0w9HBloyal4+BZEo1J0V1dHBudXBhSjcpKo2fj3JcfYx1WUtnhoR+alZFem1RPCx9mp6npZVzVD03RFL/9unLxsKSdWdfioV9dGZbWlFDMyUbEw4KBwUDAgEBAQAAAAABAAECIqasrqyiinVYSev/////wpjn5uHf2sykfWVUi56Re2ZPdm9jTjsrIBd1///ryZOE4Ne0kIve///9+e7e0sqde6y1m354rNrq5OLl3Mm+t7Wysbeuq668wsfBuLTEwcC/vLe+2fb//PPv6drS2uDe3NnWwZp6eOXf1szCtaykmpGIfnJjUDwsIBcQCwgGBAMCAQEAAAAAAAABAgkmKcSui25cb///////yaDR2saRc+H////58+fQrb68tKickYqCcFZBMCSIhXvb////////+/f07ujdzKqIfLvE3vj///LTu7CnpMTe+PTu5dfHtaKVjYeCfHVxbF5INigdFYDx/vXfx8n/+MWv7u3o5eHd1s7ItZKnzriIpuHu5tjIoXtie6Obe2NxuMvKyMbEx7WgwsGxkHq1zse+tauefmuOnquZemCWraulfHWHgXdzenVvaF5WTUAxJRoTDQkHBQMCAQEAAAAAAAAAAQICcaCK3v//////+/PQpIirzcmvqqiru8fV1M3AsqSTgWRLNyt2oLbT9uKw5tnLubeSeWHS6eno3tLAon5hY52WiHBZS4OHlKWwu8G/o4h9lYVkTnOJiYqGgn95dXBrY1dIPjIlHBUPC2X2//rq2Me3mXyPrracfWWhyqyJpqqwnXyayry0xLKIo9zd3NTHvLOroYNskaCtnn9ll7Cjg3SdmJJ7Y3h1a2BXSjoqHhYQCwgFBAMCAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAECX6KU////8unRxKieuqZ7YFOh3depk8zIxcG/sJqIeXFoWkUzJBoTDQoIb87U+dysrO/hz83/9OXx59DGr4VkX6eggG6ViIiDeWlRPS0hFxIPEKX//v/////16ufiu4+e1c/IvaV/YVxoX0s4KR4VDwsIBQQDAgEBAAAAAAAAAAAAAQEMh35pVUJAaP/////53qaFlo+FfXRrX088LSEaJC4onbWriW5ZXVtSQTEkGhQ9f5Sjoo5tYlXU//ToxtnVzLqXd1hNfPn49/Po1rKMo62mgWdkXk48LCEZJC0onLSriW5YXFpQPy8iGRM0+P/pyZR0ycWkhoPR4OHf39bIuaSFaFBHm/fx7+fVwJN1ZmWIg31sVlJQQzMmHBUiKyaToZl9ZFFbWU89LSIZEkiVuK2r5f////ns1rmSbllN1PXx7uHLoYB7hX5gU2xnV0E5X1VEMiUbFA8/mLynpsK2mXpydGtcRjQmHC48muHh08S3qpN4faC6t5l3bsC5sIl6lZCHirKvrrbJx8C1o4JoTERU4+3o49XFnHKBkox/ZlA7Skk9LiIZFCY0KCnP9vTjvLWxqp2Rhn52bF9MOSoeFo7l//725cqUdV+AgXpoVUVYWk88LCOGlpabkoh9b1tGNCcdFQ8LCAUEAwIBAQAAAAAAAAAAAA==');
     ENV = new Uint8Array(raw.length);
     for (var i = 0; i < raw.length; i++) { ENV[i] = raw.charCodeAt(i); }
   } catch (e) { ENV = null; }
-
-  function loadHand(){
-    if (shown === current) { return; }
-    shown = current;
-    closed.src = base + '-1-' + current + '.jpg';
-    bocca.style.backgroundImage = 'url("' + base + '-2-' + current + '.jpg")';
+  function loadHand(it){
+    if (it.shown === it.current) { return; }
+    it.shown = it.current;
+    it.closed.src = it.base + '-1-' + it.current + '.jpg';
   }
-
   function frameIndex(){
     if (!board) { return 3; }
     var el = null;
@@ -161,32 +158,48 @@
     if (!el) { return 3; }
     var b = board.getBoundingClientRect();
     var r = el.getBoundingClientRect();
-    var p = ((r.top + r.height / 2) - b.top) / b.height;
+    var p = ((r.top + r.height / 2) - b.top) / Math.max(1, b.height);
     p = Math.min(1, Math.max(0, p));
     return Math.min(N, Math.max(1, Math.round(p * (N - 1)) + 1));
   }
-
+  function speaking(){
+    return !audio.paused && !audio.ended && audio.currentTime > 0.02;
+  }
+  function mouthLevel(){
+    if (!speaking() || !ENV) { return 0; }
+    var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
+    return Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
+  }
+  function step(dt, ts){
+    var playing = speaking();
+    if (badge) { badge.classList.toggle('on', playing); }
+    var target = mouthLevel();
+    var k = target > items[0].level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
+    if (playing && ts - lastLine > 450) {
+      lastLine = ts;
+      var frame = frameIndex();
+      items.forEach(function(it){ it.current = frame; });
+    }
+    items.forEach(function(it){
+      it.level += (target - it.level) * k;
+      it.bocca.style.opacity = it.level.toFixed(3);
+      loadHand(it);
+    });
+  }
   function tick(ts){
     var dt = last ? Math.min(100, ts - last) : 16;
     last = ts;
-    var playing = !audio.paused && !audio.ended && audio.currentTime > 0.02;
-    if (badge) { badge.classList.toggle('on', playing); }
-
-    var target = 0;
-    if (playing && ENV) {
-      var f = ENV[Math.min(ENV.length - 1, Math.floor(audio.currentTime * RATE))] || 0;
-      target = Math.min(1, Math.max(0, (f / 255 - 0.05) / 0.7));
-    }
-    var k = target > level ? 1 - Math.pow(0.0005, dt / 1000) : 1 - Math.pow(0.02, dt / 1000);
-    level += (target - level) * k;
-    bocca.style.opacity = level.toFixed(3);
-
-    if (playing && ts - lastLine > 450) { lastLine = ts; current = frameIndex(); }
-    loadHand();
+    step(dt, ts);
     requestAnimationFrame(tick);
   }
+  audio.addEventListener('timeupdate', function(){ step(250, performance.now()); });
+  audio.addEventListener('seeked', function(){
+    items.forEach(function(it){ it.level = 0; });
+    step(16, performance.now());
+  });
   requestAnimationFrame(tick);
 })();
 </script>
+
 </body>
 </html>
